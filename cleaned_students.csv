@@ -1,0 +1,501 @@
+Student_ID,Name,Gender,Department,Section,Attendance_Pct,Study_Hours_Per_Week,Internet_Access,Parental_Education,Extracurricular,Math,Python,Statistics,DBMS,English,Exam_Date,HOD,Block,Exam_Month,Average,Total,Grade,Result
+S1017,Divya Murugan,Female,Cs,C,61.1,24.5,Yes,Postgraduate,Sports,70.0,63.0,75.0,75.0,79.0,2025-11-12,Dr. Ramesh,A,11,72.4,362.0,B,Pass
+S1081,Meena Nathan,Female,Ece,B,89.7,12.7,Yes,Graduate,Sports,63.0,55.0,52.0,54.0,75.0,2025-11-07,Dr. Suresh,B,11,59.8,299.0,D,Pass
+S1186,Rahul Selvam,Male,Cs,B,72.2,14.3,No,Primary,None,66.0,72.0,48.0,58.0,81.0,2025-11-10,Dr. Ramesh,A,11,65.0,325.0,C,Pass
+S1328,Suresh Pillai,Male,It,C,100.0,6.0,Yes,Primary,None,67.0,44.0,43.0,55.0,63.0,2025-11-06,Dr. Anitha,A,11,54.4,272.0,D,Pass
+S1420,Janani Krishnan,Female,Cs,B,77.2,5.9,No,High School,Sports,53.0,39.0,42.0,43.0,43.0,2025-11-05,Dr. Ramesh,A,11,44.0,220.0,D,Pass
+S1305,Deepa Kumar,Female,Cs,A,84.0,8.7,Yes,High School,Coding Club,56.0,55.0,51.0,40.0,59.0,2025-11-06,Dr. Ramesh,A,11,52.2,261.0,D,Pass
+S1127,Karthik Iyer,Male,It,C,80.1,2.3,Yes,High School,Music,38.0,47.0,37.0,45.0,53.0,2025-11-09,Dr. Anitha,A,11,44.0,220.0,D,Pass
+S1165,Harish Kumar,Male,Commerce,A,79.7,15.0,Yes,High School,Music,54.0,63.0,49.0,59.0,74.0,2025-11-03,Dr. Latha,D,11,59.8,299.0,D,Pass
+S1334,Priya Krishnan,Female,Mechanical,B,74.8,12.5,Yes,Graduate,Coding Club,64.0,56.0,41.0,60.0,70.0,2025-11-08,Dr. Mohan,C,11,58.2,291.0,D,Pass
+S1131,Meena Raman,Female,It,C,80.6,13.2,Yes,Primary,Sports,52.0,48.0,58.0,57.0,46.0,2025-11-09,Dr. Anitha,A,11,52.2,261.0,D,Pass
+S1128,Lakshmi Babu,Female,It,A,75.6,18.7,Yes,High School,Sports,66.0,64.0,74.0,59.0,71.0,2025-11-14,Dr. Anitha,A,11,66.8,334.0,C,Pass
+S1162,Divya Pillai,Female,Mechanical,C,80.3,14.2,Yes,High School,NSS,57.0,77.0,56.0,53.0,58.0,2025-11-05,Dr. Mohan,C,11,60.2,301.0,C,Pass
+S1074,Rahul Raman,Male,Ece,B,74.3,8.2,Yes,Graduate,None,42.0,42.0,57.0,54.0,43.0,2025-11-03,Dr. Suresh,B,11,47.6,238.0,D,Pass
+S1385,Gokul Kumar,Male,Commerce,B,87.4,7.4,Yes,Graduate,Sports,54.0,75.0,51.0,46.0,44.0,2025-11-06,Dr. Latha,D,11,54.0,270.0,D,Pass
+S1228,Janani Pillai,Female,It,A,74.9,15.2,No,Graduate,Sports,41.0,60.0,41.0,60.0,74.0,2025-11-10,Dr. Anitha,A,11,55.2,276.0,D,Pass
+S1274,Meena Pillai,Female,It,C,95.8,6.8,Yes,Graduate,Sports,46.0,63.0,61.0,76.0,59.0,2025-11-08,Dr. Anitha,A,11,61.0,305.0,C,Pass
+S1156,Priya Sundaram,Female,Ece,B,77.5,16.7,Yes,Graduate,None,59.0,47.0,62.0,62.0,63.0,2025-11-11,Dr. Suresh,B,11,58.6,293.0,D,Pass
+S1444,Dinesh Murugan,Male,Commerce,A,72.0,13.3,Yes,Primary,NSS,64.0,62.0,73.0,44.0,60.0,2025-11-12,Dr. Latha,D,11,60.6,303.0,C,Pass
+S1190,Dinesh Pillai,Male,Cs,C,80.5,10.5,Yes,Graduate,Coding Club,59.0,78.0,50.0,51.0,59.0,2025-11-10,Dr. Ramesh,A,11,59.4,297.0,D,Pass
+S1212,Anitha Raj,Female,It,A,66.3,6.0,Yes,Postgraduate,Coding Club,41.0,37.0,26.0,53.0,37.0,2025-11-12,Dr. Anitha,A,11,38.8,194.0,F,Fail
+S1171,Suresh Pillai,Male,Cs,C,79.7,7.9,Yes,High School,Sports,43.0,58.0,34.0,61.0,54.0,2025-11-08,Dr. Ramesh,A,11,50.0,250.0,D,Pass
+S1015,Sowmya Iyer,Female,Commerce,A,64.9,13.0,No,Graduate,Coding Club,60.0,52.0,50.0,47.0,48.0,2025-11-12,Dr. Latha,D,11,51.4,257.0,D,Pass
+S1407,Sanjay Sundaram,Male,Cs,B,91.9,13.0,No,High School,Music,64.0,77.0,62.0,58.0,74.0,2025-11-12,Dr. Ramesh,A,11,67.0,335.0,C,Pass
+S1438,Sowmya Iyer,Female,Commerce,C,78.2,16.3,Yes,Graduate,NSS,80.0,66.0,59.0,77.0,63.0,2025-11-09,Dr. Latha,D,11,69.0,345.0,C,Pass
+S1088,Praveen Nathan,Male,Commerce,A,84.5,10.0,Yes,High School,Sports,65.0,66.0,56.0,61.0,65.0,2025-11-03,Dr. Latha,D,11,62.6,313.0,C,Pass
+S1281,Sanjay Nathan,Male,Ece,A,92.9,12.1,No,Graduate,None,63.0,48.0,47.0,66.0,66.0,2025-11-04,Dr. Suresh,B,11,58.0,290.0,D,Pass
+S1028,Deepa Raman,Female,Cs,C,70.0,7.1,Yes,Primary,None,44.0,51.0,51.0,49.0,78.0,2025-11-04,Dr. Ramesh,A,11,54.6,273.0,D,Pass
+S1125,Kavya Raj,Female,Ece,C,90.9,13.4,No,Postgraduate,Coding Club,58.0,41.0,66.0,78.0,73.0,2025-11-11,Dr. Suresh,B,11,63.2,316.0,C,Pass
+S1210,Kavya Pillai,Female,It,C,72.3,13.2,Yes,Graduate,None,44.0,43.0,49.0,68.0,59.0,2025-11-13,Dr. Anitha,A,11,52.6,263.0,D,Pass
+S1280,Rahul Murugan,Male,It,A,76.6,14.6,No,Graduate,Sports,38.0,58.0,49.0,69.0,57.0,2025-11-06,Dr. Anitha,A,11,54.2,271.0,D,Pass
+S1202,Meena Sundaram,Female,Cs,C,68.3,8.5,Yes,Postgraduate,Coding Club,50.0,60.0,44.0,34.0,51.0,2025-11-09,Dr. Ramesh,A,11,47.8,239.0,D,Pass
+S1320,Keerthi Raman,Female,It,C,59.4,21.3,No,High School,None,53.0,66.0,52.0,74.0,68.0,2025-11-09,Dr. Anitha,A,11,62.6,313.0,C,Pass
+S1240,Swetha Raman,Female,Mechanical,B,71.1,15.0,Yes,Graduate,Coding Club,46.0,61.0,41.0,63.0,60.0,2025-11-09,Dr. Mohan,C,11,54.2,271.0,D,Pass
+S1112,Sowmya Raj,Female,Ece,C,64.1,12.9,Yes,High School,None,57.0,63.0,50.0,57.0,62.0,2025-11-07,Dr. Suresh,B,11,57.8,289.0,D,Pass
+S1154,Dinesh Raj,Male,It,B,82.1,14.4,Yes,High School,Sports,53.0,70.0,59.0,63.0,47.0,2025-11-06,Dr. Anitha,A,11,58.4,292.0,D,Pass
+S1038,Priya Krishnan,Female,It,B,77.6,8.2,Yes,High School,None,42.0,57.0,38.0,60.0,66.0,2025-11-13,Dr. Anitha,A,11,52.6,263.0,D,Pass
+S1104,Arun Raman,Male,Commerce,B,82.8,8.3,No,Graduate,Sports,40.0,44.0,20.0,39.0,59.0,2025-11-07,Dr. Latha,D,11,40.4,202.0,D,Pass
+S1231,Karthik Krishnan,Male,Commerce,C,87.2,11.3,Yes,High School,Sports,61.0,67.0,56.0,68.0,55.0,2025-11-03,Dr. Latha,D,11,61.4,307.0,C,Pass
+S1461,Deepa Iyer,Female,Mechanical,C,58.2,8.5,Yes,High School,Sports,47.0,43.0,34.0,46.0,56.0,2025-11-04,Dr. Mohan,C,11,45.2,226.0,D,Pass
+S1470,Kavya Iyer,Female,Cs,B,100.0,17.7,Yes,Graduate,Music,84.0,65.0,56.0,91.0,68.0,2025-11-08,Dr. Ramesh,A,11,72.8,364.0,B,Pass
+S1289,Keerthi Raj,Female,It,A,78.7,11.5,Yes,High School,None,55.0,65.0,57.0,66.0,57.0,2025-11-12,Dr. Anitha,A,11,60.0,300.0,C,Pass
+S1215,Anitha Raman,Female,Commerce,B,83.3,12.9,Yes,Graduate,Coding Club,71.0,63.0,61.0,66.0,57.0,2025-11-03,Dr. Latha,D,11,63.6,318.0,C,Pass
+S1360,Janani Babu,Female,Cs,B,76.6,12.7,Yes,High School,Sports,33.0,73.0,58.0,45.0,84.0,2025-11-08,Dr. Ramesh,A,11,58.6,293.0,D,Pass
+S1452,Kavya Murugan,Female,Ece,B,97.6,16.5,Yes,Postgraduate,Sports,86.0,65.0,61.0,73.0,78.0,2025-11-04,Dr. Suresh,B,11,72.6,363.0,B,Pass
+S1386,Naveen Raj,Male,It,A,67.1,3.8,Yes,Graduate,Sports,57.0,39.0,33.0,40.0,43.0,2025-11-07,Dr. Anitha,A,11,42.4,212.0,D,Pass
+S1303,Suresh Selvam,Male,Cs,C,80.7,10.8,Yes,Postgraduate,None,48.0,63.0,63.0,59.0,62.0,2025-11-07,Dr. Ramesh,A,11,59.0,295.0,D,Pass
+S1341,Nandhini Iyer,Female,Cs,B,74.4,13.8,Yes,Graduate,None,53.0,66.0,60.0,55.0,62.0,2025-11-06,Dr. Ramesh,A,11,59.2,296.0,D,Pass
+S1058,Manoj Pillai,Male,Cs,C,73.9,20.6,Yes,Primary,Sports,75.0,77.0,59.0,62.0,64.0,2025-11-07,Dr. Ramesh,A,11,67.4,337.0,C,Pass
+S1357,Rahul Sundaram,Male,Cs,B,77.3,17.3,Yes,Primary,None,60.0,69.0,57.0,79.0,79.0,2025-11-03,Dr. Ramesh,A,11,68.8,344.0,C,Pass
+S1389,Nandhini Devi,Female,Cs,A,95.9,12.1,Yes,Graduate,Coding Club,65.0,69.0,50.0,82.0,73.0,2025-11-09,Dr. Ramesh,A,11,67.8,339.0,C,Pass
+S1306,Praveen Selvam,Male,Ece,C,88.3,13.3,No,High School,Coding Club,76.0,55.0,53.0,56.0,72.0,2025-11-10,Dr. Suresh,B,11,62.4,312.0,C,Pass
+S1108,Deepa Devi,Female,Mechanical,A,79.6,14.8,No,High School,Music,57.0,76.0,37.0,60.0,47.0,2025-11-12,Dr. Mohan,C,11,55.4,277.0,D,Pass
+S1272,Naveen Krishnan,Male,Ece,A,67.9,13.8,Yes,Graduate,NSS,46.0,54.0,59.0,71.0,60.0,2025-11-04,Dr. Suresh,B,11,58.0,290.0,D,Pass
+S1335,Gokul Iyer,Male,Commerce,B,90.8,4.7,Yes,Postgraduate,Music,33.0,56.0,51.0,44.0,46.0,2025-11-13,Dr. Latha,D,11,46.0,230.0,D,Pass
+S1413,Harish Selvam,Male,Mechanical,B,77.9,10.9,Yes,High School,None,59.0,45.0,63.0,55.0,48.0,2025-11-04,Dr. Mohan,C,11,54.0,270.0,D,Pass
+S1425,Manoj Pillai,Male,It,B,85.3,4.0,Yes,High School,None,37.0,59.0,31.0,57.0,55.0,2025-11-08,Dr. Anitha,A,11,47.8,239.0,D,Pass
+S1412,Dinesh Sundaram,Male,Ece,A,76.6,11.2,Yes,Graduate,None,63.0,52.0,69.0,49.0,46.0,2025-11-09,Dr. Suresh,B,11,55.8,279.0,D,Pass
+S1204,Swetha Selvam,Female,Cs,C,88.6,23.0,No,High School,Coding Club,73.0,83.0,87.0,88.0,69.0,2025-11-08,Dr. Ramesh,A,11,80.0,400.0,A,Pass
+S1140,Suresh Sundaram,Male,Ece,C,95.7,8.7,Yes,High School,Music,66.0,56.0,62.0,82.0,64.0,2025-11-14,Dr. Suresh,B,11,66.0,330.0,C,Pass
+S1137,Priya Nathan,Female,It,B,89.7,15.6,No,High School,Music,68.0,75.0,61.0,60.0,67.0,2025-11-04,Dr. Anitha,A,11,66.2,331.0,C,Pass
+S1365,Karthik Murugan,Male,Commerce,A,52.7,9.6,Yes,Graduate,Sports,36.0,37.0,31.0,51.0,60.0,2025-11-03,Dr. Latha,D,11,43.0,215.0,D,Pass
+S1463,Kavya Devi,Female,Ece,C,94.9,4.4,Yes,Primary,Sports,56.0,59.0,63.0,59.0,60.0,2025-11-03,Dr. Suresh,B,11,59.4,297.0,D,Pass
+S1197,Dinesh Iyer,Male,Ece,A,83.8,15.9,No,Graduate,NSS,54.0,91.0,52.0,64.0,64.0,2025-11-03,Dr. Suresh,B,11,65.0,325.0,C,Pass
+S1252,Dinesh Sundaram,Male,It,A,88.3,2.6,No,High School,Coding Club,34.0,48.0,30.0,41.0,38.0,2025-11-10,Dr. Anitha,A,11,38.2,191.0,F,Fail
+S1211,Harish Raman,Male,It,A,70.4,13.6,Yes,High School,Coding Club,59.0,53.0,54.0,33.0,70.0,2025-11-13,Dr. Anitha,A,11,53.8,269.0,D,Pass
+S1238,Karthik Selvam,Male,Cs,A,82.3,25.9,Yes,Graduate,None,83.0,77.0,56.0,84.0,94.0,2025-11-05,Dr. Ramesh,A,11,78.8,394.0,B,Pass
+S1176,Gokul Devi,Male,Cs,B,77.0,19.4,Yes,High School,None,74.0,76.0,88.0,64.0,67.0,2025-11-04,Dr. Ramesh,A,11,73.8,369.0,B,Pass
+S1041,Karthik Sundaram,Male,Cs,A,74.3,11.2,Yes,Graduate,Music,58.0,69.0,53.0,46.0,73.0,2025-11-09,Dr. Ramesh,A,11,59.8,299.0,D,Pass
+S1052,Manoj Raj,Male,It,A,99.9,16.7,Yes,Graduate,Coding Club,86.0,85.0,41.0,70.0,77.0,2025-11-04,Dr. Anitha,A,11,71.8,359.0,B,Pass
+S1082,Arun Selvam,Male,Ece,B,87.9,18.2,No,High School,NSS,86.0,79.0,68.0,62.0,78.0,2025-11-05,Dr. Suresh,B,11,74.6,373.0,B,Pass
+S1370,Kavya Kumar,Female,Mechanical,A,90.6,12.9,Yes,Graduate,None,47.0,39.0,50.0,65.0,80.0,2025-11-08,Dr. Mohan,C,11,56.2,281.0,D,Pass
+S1044,Manoj Raj,Male,Cs,B,82.9,15.7,Yes,High School,NSS,57.0,74.0,62.0,71.0,80.0,2025-11-03,Dr. Ramesh,A,11,68.8,344.0,C,Pass
+S1379,Vignesh Raman,Male,Ece,C,92.8,21.4,Yes,Primary,None,72.0,82.0,66.0,74.0,95.0,2025-11-03,Dr. Suresh,B,11,77.8,389.0,B,Pass
+S1421,Lakshmi Raj,Female,It,A,77.5,17.6,Yes,High School,None,64.0,56.0,63.0,67.0,76.0,2025-11-04,Dr. Anitha,A,11,65.2,326.0,C,Pass
+S1103,Divya Raman,Female,Mechanical,C,82.0,9.9,Yes,High School,None,46.0,69.0,47.0,55.0,50.0,2025-11-03,Dr. Mohan,C,11,53.4,267.0,D,Pass
+S1375,Kavya Iyer,Female,It,B,75.0,16.9,Yes,Graduate,NSS,60.0,71.0,53.0,86.0,59.0,2025-11-09,Dr. Anitha,A,11,65.8,329.0,C,Pass
+S1352,Gokul Devi,Male,It,B,80.9,4.1,Yes,High School,None,60.0,56.0,48.0,57.0,76.0,2025-11-11,Dr. Anitha,A,11,59.4,297.0,D,Pass
+S1067,Anitha Krishnan,Female,Mechanical,C,87.2,20.0,Yes,High School,Coding Club,82.0,81.0,65.0,66.0,80.0,2025-11-07,Dr. Mohan,C,11,74.8,374.0,B,Pass
+S1225,Deepa Murugan,Female,It,C,60.0,10.8,Yes,Graduate,Coding Club,48.0,53.0,61.0,37.0,50.0,2025-11-13,Dr. Anitha,A,11,49.8,249.0,D,Pass
+S1345,Lakshmi Kumar,Female,Ece,B,84.0,14.5,Yes,Graduate,Coding Club,54.0,59.0,45.0,60.0,72.0,2025-11-14,Dr. Suresh,B,11,58.0,290.0,D,Pass
+S1226,Karthik Murugan,Male,Ece,B,80.6,17.2,Yes,High School,None,83.0,64.0,55.0,60.0,66.0,2025-11-05,Dr. Suresh,B,11,65.6,328.0,C,Pass
+S1443,Naveen Selvam,Male,Mechanical,C,83.5,17.0,Yes,Primary,NSS,46.0,64.0,66.0,63.0,68.0,2025-11-13,Dr. Mohan,C,11,61.4,307.0,C,Pass
+S1456,Priya Raman,Female,Cs,C,92.1,1.0,Yes,Primary,Sports,42.0,54.0,38.0,40.0,55.0,2025-11-05,Dr. Ramesh,A,11,45.8,229.0,D,Pass
+S1318,Nandhini Kumar,Female,Ece,C,100.0,15.1,Yes,High School,None,74.0,74.0,64.0,81.0,71.0,2025-11-10,Dr. Suresh,B,11,72.8,364.0,B,Pass
+S1016,Nandhini Raj,Female,Cs,C,88.1,13.2,Yes,Graduate,None,65.0,74.0,42.0,63.0,74.0,2025-11-07,Dr. Ramesh,A,11,63.6,318.0,C,Pass
+S1113,Janani Raj,Female,Mechanical,A,58.4,15.7,Yes,Graduate,NSS,48.0,60.0,63.0,61.0,59.0,2025-11-11,Dr. Mohan,C,11,58.2,291.0,D,Pass
+S1249,Lakshmi Krishnan,Female,Commerce,B,80.1,19.1,Yes,High School,Sports,80.0,63.0,75.0,68.0,88.0,2025-11-13,Dr. Latha,D,11,74.8,374.0,B,Pass
+S1145,Lakshmi Kumar,Female,Mechanical,B,76.4,12.4,Yes,Primary,NSS,48.0,34.0,32.0,71.0,68.0,2025-11-08,Dr. Mohan,C,11,50.6,253.0,D,Pass
+S1371,Dinesh Devi,Male,Ece,A,70.6,17.7,Yes,High School,NSS,54.0,75.0,63.0,61.0,70.0,2025-11-13,Dr. Suresh,B,11,64.6,323.0,C,Pass
+S1068,Vignesh Nathan,Male,It,B,51.0,13.1,No,High School,Coding Club,37.0,48.0,51.0,41.0,48.0,2025-11-06,Dr. Anitha,A,11,45.0,225.0,D,Pass
+S1102,Vignesh Selvam,Male,Cs,A,98.9,14.7,Yes,Graduate,Coding Club,53.0,74.0,55.0,78.0,79.0,2025-11-12,Dr. Ramesh,A,11,67.8,339.0,C,Pass
+S1187,Karthik Raj,Male,Commerce,A,69.3,13.4,Yes,Postgraduate,NSS,68.0,50.0,50.0,60.0,72.0,2025-11-04,Dr. Latha,D,11,60.0,300.0,C,Pass
+S1135,Divya Krishnan,Female,Cs,A,81.2,15.9,Yes,Primary,Music,71.0,72.0,58.0,68.0,66.0,2025-11-14,Dr. Ramesh,A,11,67.0,335.0,C,Pass
+S1331,Lakshmi Babu,Female,Cs,C,83.1,5.7,Yes,Graduate,NSS,52.0,58.0,62.0,60.0,62.0,2025-11-10,Dr. Ramesh,A,11,58.8,294.0,D,Pass
+S1297,Sowmya Krishnan,Female,Cs,C,85.2,22.5,Yes,Primary,None,90.0,83.0,82.0,87.0,64.0,2025-11-04,Dr. Ramesh,A,11,81.2,406.0,A,Pass
+S1489,Anitha Krishnan,Female,Cs,C,87.4,9.6,Yes,High School,NSS,68.0,54.0,61.0,73.0,76.0,2025-11-04,Dr. Ramesh,A,11,66.4,332.0,C,Pass
+S1480,Suresh Raman,Male,Cs,B,77.6,10.0,Yes,Graduate,None,48.0,59.0,57.0,52.0,52.0,2025-11-13,Dr. Ramesh,A,11,53.6,268.0,D,Pass
+S1267,Manoj Murugan,Male,Ece,B,80.5,9.3,Yes,Graduate,Sports,46.0,56.0,51.0,60.0,73.0,2025-11-03,Dr. Suresh,B,11,57.2,286.0,D,Pass
+S1119,Manoj Krishnan,Male,Cs,B,53.9,2.9,No,High School,None,30.0,45.0,28.0,34.0,54.0,2025-11-06,Dr. Ramesh,A,11,38.2,191.0,F,Fail
+S1490,Meena Krishnan,Female,Cs,B,90.8,24.0,Yes,Graduate,Music,78.0,90.0,90.0,84.0,87.0,2025-11-06,Dr. Ramesh,A,11,85.8,429.0,A,Pass
+S1418,Dinesh Iyer,Male,It,C,73.9,23.0,Yes,High School,None,69.0,81.0,81.0,62.0,79.0,2025-11-12,Dr. Anitha,A,11,74.4,372.0,B,Pass
+S1138,Harish Iyer,Male,Cs,C,71.2,15.2,Yes,Graduate,Music,57.0,53.0,57.0,49.0,74.0,2025-11-10,Dr. Ramesh,A,11,58.0,290.0,D,Pass
+S1314,Harish Pillai,Male,Ece,C,91.5,22.5,Yes,Primary,None,82.0,83.0,73.0,63.0,82.0,2025-11-04,Dr. Suresh,B,11,76.6,383.0,B,Pass
+S1395,Divya Pillai,Female,It,A,67.2,16.4,No,Graduate,None,61.0,79.0,61.0,61.0,62.0,2025-11-04,Dr. Anitha,A,11,64.8,324.0,C,Pass
+S1091,Manoj Raj,Male,Cs,A,86.7,6.2,Yes,Graduate,NSS,55.0,67.0,33.0,38.0,62.0,2025-11-10,Dr. Ramesh,A,11,51.0,255.0,D,Pass
+S1032,Rahul Selvam,Male,Commerce,C,85.8,13.9,Yes,Primary,None,58.0,71.0,41.0,55.0,72.0,2025-11-04,Dr. Latha,D,11,59.4,297.0,D,Pass
+S1343,Anitha Murugan,Female,Cs,C,49.1,12.5,Yes,High School,Coding Club,40.0,63.0,34.0,46.0,54.0,2025-11-13,Dr. Ramesh,A,11,47.4,237.0,D,Pass
+S1117,Gokul Devi,Male,Mechanical,C,79.4,14.1,Yes,Graduate,Sports,53.0,55.0,41.0,67.0,60.0,2025-11-03,Dr. Mohan,C,11,55.2,276.0,D,Pass
+S1391,Keerthi Nathan,Female,It,A,86.3,10.8,Yes,Primary,None,57.0,62.0,59.0,65.0,64.0,2025-11-06,Dr. Anitha,A,11,61.4,307.0,C,Pass
+S1322,Gokul Sundaram,Male,Ece,C,80.0,14.5,Yes,High School,None,53.0,65.0,66.0,69.0,77.0,2025-11-08,Dr. Suresh,B,11,66.0,330.0,C,Pass
+S1160,Nandhini Iyer,Female,Cs,A,87.5,10.2,Yes,Primary,None,57.0,69.0,48.0,63.0,45.0,2025-11-08,Dr. Ramesh,A,11,56.4,282.0,D,Pass
+S1404,Kavya Selvam,Female,Cs,B,86.1,19.1,No,Postgraduate,None,63.0,67.0,81.0,74.0,94.0,2025-11-13,Dr. Ramesh,A,11,75.8,379.0,B,Pass
+S1397,Rahul Kumar,Male,Ece,B,81.3,13.2,Yes,Graduate,None,50.0,70.0,37.0,66.0,58.0,2025-11-04,Dr. Suresh,B,11,56.2,281.0,D,Pass
+S1219,Karthik Raj,Male,Ece,B,85.7,13.2,Yes,Graduate,None,54.0,75.0,52.0,55.0,76.0,2025-11-08,Dr. Suresh,B,11,62.4,312.0,C,Pass
+S1427,Anitha Sundaram,Female,It,B,61.0,8.7,No,High School,Sports,45.0,41.0,44.0,49.0,53.0,2025-11-06,Dr. Anitha,A,11,46.4,232.0,D,Pass
+S1084,Lakshmi Sundaram,Male,Ece,B,71.3,13.5,Yes,Graduate,NSS,53.0,76.0,38.0,50.0,67.0,2025-11-11,Dr. Suresh,B,11,56.8,284.0,D,Pass
+S1245,Meena Devi,Female,Commerce,A,91.9,15.2,Yes,Graduate,NSS,55.0,83.0,45.0,71.0,78.0,2025-11-04,Dr. Latha,D,11,66.4,332.0,C,Pass
+S1242,Lakshmi Pillai,Female,Mechanical,A,77.4,11.5,Yes,Postgraduate,None,42.0,54.0,54.0,60.0,58.0,2025-11-10,Dr. Mohan,C,11,53.6,268.0,D,Pass
+S1409,Keerthi Pillai,Female,It,A,69.7,12.1,Yes,Graduate,None,69.0,47.0,55.0,46.0,71.0,2025-11-03,Dr. Anitha,A,11,57.6,288.0,D,Pass
+S1062,Divya Babu,Female,Cs,B,68.5,1.0,Yes,Primary,None,22.0,43.0,52.0,50.0,47.0,2025-11-05,Dr. Ramesh,A,11,42.8,214.0,D,Pass
+S1483,Harish Raj,Male,Cs,C,67.9,7.9,Yes,Postgraduate,Sports,45.0,70.0,46.0,64.0,51.0,2025-11-04,Dr. Ramesh,A,11,55.2,276.0,D,Pass
+S1349,Manoj Iyer,Male,Mechanical,A,94.0,14.2,Yes,Graduate,Coding Club,53.0,72.0,71.0,78.0,75.0,2025-11-10,Dr. Mohan,C,11,69.8,349.0,C,Pass
+S1133,Naveen Devi,Male,Commerce,C,81.1,13.1,Yes,Postgraduate,None,63.0,80.0,57.0,60.0,65.0,2025-11-06,Dr. Latha,D,11,65.0,325.0,C,Pass
+S1178,Suresh Sundaram,Male,Mechanical,C,90.1,18.9,Yes,High School,None,69.0,94.0,59.0,71.0,77.0,2025-11-08,Dr. Mohan,C,11,74.0,370.0,B,Pass
+S1060,Priya Raj,Female,Commerce,B,83.1,4.3,No,Postgraduate,None,40.0,48.0,42.0,40.0,61.0,2025-11-13,Dr. Latha,D,11,46.2,231.0,D,Pass
+S1205,Naveen Raj,Male,Commerce,A,87.7,20.0,Yes,High School,NSS,81.0,73.0,74.0,78.0,85.0,2025-11-10,Dr. Latha,D,11,78.2,391.0,B,Pass
+S1106,Keerthi Raman,Female,It,C,77.3,10.8,No,High School,NSS,56.0,58.0,47.0,55.0,52.0,2025-11-03,Dr. Anitha,A,11,53.6,268.0,D,Pass
+S1011,Swetha Raj,Female,Ece,A,77.3,14.5,No,High School,None,59.0,67.0,72.0,49.0,61.0,2025-11-06,Dr. Suresh,B,11,61.6,308.0,C,Pass
+S1056,Harish Babu,Male,Cs,A,81.8,15.1,No,Graduate,None,57.0,60.0,62.0,68.0,61.0,2025-11-04,Dr. Ramesh,A,11,61.6,308.0,C,Pass
+S1462,Praveen Nathan,Male,Mechanical,B,77.7,19.1,Yes,Graduate,Music,61.0,70.0,69.0,69.0,64.0,2025-11-04,Dr. Mohan,C,11,66.6,333.0,C,Pass
+S1445,Sowmya Sundaram,Female,Mechanical,C,70.9,17.1,Yes,High School,Sports,65.0,59.0,54.0,62.0,82.0,2025-11-12,Dr. Mohan,C,11,64.4,322.0,C,Pass
+S1057,Janani Krishnan,Female,Ece,C,78.8,10.4,Yes,High School,Coding Club,60.0,66.0,62.0,64.0,56.0,2025-11-06,Dr. Suresh,B,11,61.6,308.0,C,Pass
+S1367,Gokul Nathan,Male,Cs,A,56.2,18.3,Yes,High School,Coding Club,57.0,82.0,65.0,54.0,66.0,2025-11-04,Dr. Ramesh,A,11,64.8,324.0,C,Pass
+S1167,Rahul Raj,Male,Cs,A,80.1,2.3,Yes,Primary,Coding Club,44.0,38.0,31.0,49.0,69.0,2025-11-05,Dr. Ramesh,A,11,46.2,231.0,D,Pass
+S1089,Lakshmi Raj,Female,It,C,81.5,16.8,Yes,Primary,None,68.0,68.0,70.0,71.0,58.0,2025-11-10,Dr. Anitha,A,11,67.0,335.0,C,Pass
+S1273,Manoj Raj,Male,Commerce,A,65.4,12.9,Yes,Graduate,NSS,64.0,57.0,65.0,61.0,56.0,2025-11-06,Dr. Latha,D,11,60.6,303.0,C,Pass
+S1025,Lakshmi Nathan,Female,Cs,A,71.9,17.9,Yes,High School,Sports,75.0,73.0,75.0,51.0,77.0,2025-11-09,Dr. Ramesh,A,11,70.2,351.0,B,Pass
+S1115,Anitha Pillai,Female,Cs,A,79.0,6.7,Yes,Graduate,None,67.0,45.0,53.0,42.0,52.0,2025-11-04,Dr. Ramesh,A,11,51.8,259.0,D,Pass
+S1403,Praveen Nathan,Male,Cs,C,77.3,21.1,Yes,Graduate,None,61.0,83.0,68.0,56.0,79.0,2025-11-05,Dr. Ramesh,A,11,69.4,347.0,C,Pass
+S1346,Naveen Murugan,Male,It,B,72.5,4.4,Yes,Graduate,Sports,44.0,57.0,19.0,59.0,57.0,2025-11-03,Dr. Anitha,A,11,47.2,236.0,D,Pass
+S1431,Arun Kumar,Male,Mechanical,A,80.1,19.1,Yes,Primary,Sports,61.0,85.0,68.0,69.0,84.0,2025-11-13,Dr. Mohan,C,11,73.4,367.0,B,Pass
+S1355,Kavya Iyer,Female,Cs,C,80.1,13.2,No,High School,None,67.0,58.0,59.0,64.0,73.0,2025-11-12,Dr. Ramesh,A,11,64.2,321.0,C,Pass
+S1255,Keerthi Raman,Female,Ece,C,69.2,8.9,No,Primary,Coding Club,48.0,54.0,64.0,33.0,45.0,2025-11-07,Dr. Suresh,B,11,48.8,244.0,D,Pass
+S1191,Divya Sundaram,Female,Cs,C,78.6,11.5,Yes,Primary,Sports,49.0,57.0,53.0,52.0,63.0,2025-11-03,Dr. Ramesh,A,11,54.8,274.0,D,Pass
+S1158,Janani Sundaram,Female,Cs,A,79.2,5.1,Yes,Graduate,None,40.0,58.0,36.0,57.0,40.0,2025-11-12,Dr. Ramesh,A,11,46.2,231.0,D,Pass
+S1476,Kavya Kumar,Female,Mechanical,B,70.9,22.0,Yes,Graduate,NSS,65.0,86.0,79.0,87.0,66.0,2025-11-09,Dr. Mohan,C,11,76.6,383.0,B,Pass
+S1454,Naveen Sundaram,Male,Ece,B,61.3,1.0,Yes,High School,Sports,12.0,34.0,39.0,45.0,40.0,2025-11-09,Dr. Suresh,B,11,34.0,170.0,F,Fail
+S1198,Manoj Pillai,Male,Mechanical,B,69.1,40.0,Yes,Postgraduate,Coding Club,35.0,53.0,46.0,49.0,45.0,2025-11-14,Dr. Mohan,C,11,45.6,228.0,D,Pass
+S1129,Keerthi Krishnan,Female,Ece,B,71.9,9.1,Yes,Primary,Coding Club,57.0,64.0,51.0,58.0,50.0,2025-11-10,Dr. Suresh,B,11,56.0,280.0,D,Pass
+S1474,Gokul Iyer,Male,Ece,C,80.1,20.5,Yes,Postgraduate,None,73.0,76.0,75.0,72.0,76.0,2025-11-09,Dr. Suresh,B,11,74.4,372.0,B,Pass
+S1124,Dinesh Murugan,Male,It,C,80.8,10.5,Yes,High School,Music,53.0,60.0,66.0,72.0,61.0,2025-11-06,Dr. Anitha,A,11,62.4,312.0,C,Pass
+S1340,Kavya Kumar,Female,It,C,76.0,11.8,Yes,High School,None,65.0,86.0,62.0,63.0,65.0,2025-11-13,Dr. Anitha,A,11,68.2,341.0,C,Pass
+S1279,Rahul Devi,Male,Ece,B,69.1,9.9,Yes,Graduate,Sports,42.0,62.0,50.0,50.0,68.0,2025-11-06,Dr. Suresh,B,11,54.4,272.0,D,Pass
+S1263,Sanjay Kumar,Male,It,B,80.1,10.7,Yes,Graduate,Coding Club,54.0,54.0,41.0,48.0,69.0,2025-11-07,Dr. Anitha,A,11,53.2,266.0,D,Pass
+S1099,Keerthi Pillai,Female,Cs,C,74.0,18.0,Yes,Postgraduate,None,65.0,60.0,54.0,73.0,70.0,2025-11-14,Dr. Ramesh,A,11,64.4,322.0,C,Pass
+S1269,Sowmya Kumar,Female,Cs,B,100.0,14.4,Yes,High School,NSS,76.0,83.0,66.0,86.0,73.0,2025-11-07,Dr. Ramesh,A,11,76.8,384.0,B,Pass
+S1300,Arun Babu,Male,Cs,B,80.1,14.4,Yes,Graduate,Sports,67.0,60.0,40.0,72.0,67.0,2025-11-10,Dr. Ramesh,A,11,61.2,306.0,C,Pass
+S1468,Kavya Raj,Female,Ece,A,72.4,8.9,Yes,Postgraduate,None,63.0,65.0,44.0,49.0,59.0,2025-11-14,Dr. Suresh,B,11,56.0,280.0,D,Pass
+S1377,Priya Devi,Female,It,B,100.0,15.1,Yes,High School,Sports,83.0,70.0,72.0,64.0,83.0,2025-11-12,Dr. Anitha,A,11,74.4,372.0,B,Pass
+S1402,Keerthi Sundaram,Female,Mechanical,C,67.7,8.6,Yes,High School,None,48.0,47.0,36.0,48.0,49.0,2025-11-12,Dr. Mohan,C,11,45.6,228.0,D,Pass
+S1147,Manoj Devi,Male,Cs,B,95.7,16.5,No,Primary,Music,65.0,78.0,57.0,68.0,64.0,2025-11-11,Dr. Ramesh,A,11,66.4,332.0,C,Pass
+S1181,Deepa Iyer,Female,Cs,A,77.3,6.6,No,Graduate,Coding Club,37.0,49.0,52.0,52.0,46.0,2025-11-10,Dr. Ramesh,A,11,47.2,236.0,D,Pass
+S1358,Priya Raj,Female,It,C,85.2,13.2,Yes,High School,Music,60.0,75.0,86.0,66.0,58.0,2025-11-12,Dr. Anitha,A,11,69.0,345.0,C,Pass
+S1304,Meena Sundaram,Female,Cs,A,76.6,8.7,Yes,High School,Music,53.0,66.0,52.0,54.0,64.0,2025-11-06,Dr. Ramesh,A,11,57.8,289.0,D,Pass
+S1241,Praveen Nathan,Male,Ece,A,72.7,8.4,No,High School,None,50.0,56.0,59.0,46.0,52.0,2025-11-10,Dr. Suresh,B,11,52.6,263.0,D,Pass
+S1248,Dinesh Pillai,Male,Cs,C,84.9,15.3,No,Graduate,None,65.0,59.0,81.0,68.0,84.0,2025-11-13,Dr. Ramesh,A,11,71.4,357.0,B,Pass
+S1326,Naveen Raman,Male,It,C,85.0,20.1,Yes,Graduate,Music,75.0,66.0,79.0,60.0,74.0,2025-11-03,Dr. Anitha,A,11,70.8,354.0,B,Pass
+S1460,Harish Babu,Male,It,B,52.7,6.7,No,Graduate,Sports,38.0,44.0,26.0,35.0,35.0,2025-11-05,Dr. Anitha,A,11,35.6,178.0,F,Fail
+S1109,Dinesh Babu,Male,It,B,86.4,17.6,Yes,High School,None,56.0,82.0,77.0,64.0,77.0,2025-11-10,Dr. Anitha,A,11,71.2,356.0,B,Pass
+S1437,Anitha Babu,Female,It,C,73.4,6.2,Yes,Graduate,None,41.0,46.0,38.0,58.0,61.0,2025-11-12,Dr. Anitha,A,11,48.8,244.0,D,Pass
+S1004,Dinesh Selvam,Male,It,A,77.7,16.3,Yes,High School,Sports,70.0,75.0,72.0,60.0,62.0,2025-11-09,Dr. Anitha,A,11,67.8,339.0,C,Pass
+S1408,Harish Murugan,Male,Cs,C,76.2,17.4,Yes,High School,NSS,48.0,53.0,67.0,62.0,72.0,2025-11-06,Dr. Ramesh,A,11,60.4,302.0,C,Pass
+S1195,Priya Murugan,Female,It,C,82.0,12.8,Yes,High School,None,68.0,39.0,64.0,60.0,55.0,2025-11-06,Dr. Anitha,A,11,57.2,286.0,D,Pass
+S1083,Praveen Nathan,Male,It,A,100.0,15.2,Yes,High School,NSS,81.0,68.0,69.0,72.0,51.0,2025-11-07,Dr. Anitha,A,11,68.2,341.0,C,Pass
+S1261,Priya Kumar,Female,Ece,A,81.9,19.2,Yes,Postgraduate,Coding Club,56.0,69.0,2.0,68.0,60.0,2025-11-09,Dr. Suresh,B,11,51.0,255.0,D,Pass
+S1054,Suresh Raman,Male,Ece,A,77.7,4.0,Yes,High School,None,45.0,53.0,34.0,36.0,50.0,2025-11-14,Dr. Suresh,B,11,43.6,218.0,D,Pass
+S1262,Harish Sundaram,Male,Ece,B,69.9,7.0,Yes,Postgraduate,None,66.0,45.0,73.0,40.0,49.0,2025-11-10,Dr. Suresh,B,11,54.6,273.0,D,Pass
+S1085,Deepa Raj,Female,Ece,B,66.0,20.8,No,High School,NSS,60.0,75.0,44.0,61.0,61.0,2025-11-10,Dr. Suresh,B,11,60.2,301.0,C,Pass
+S1440,Dinesh Raman,Male,Ece,A,85.2,8.6,No,High School,Coding Club,53.0,61.0,49.0,63.0,71.0,2025-11-14,Dr. Suresh,B,11,59.4,297.0,D,Pass
+S1180,Keerthi Devi,Female,Ece,B,93.5,13.0,No,Graduate,None,61.0,66.0,74.0,75.0,61.0,2025-11-13,Dr. Suresh,B,11,67.4,337.0,C,Pass
+S1498,Naveen Babu,Male,Cs,B,71.9,8.0,No,Postgraduate,Sports,56.0,59.0,30.0,44.0,50.0,2025-11-03,Dr. Ramesh,A,11,47.8,239.0,D,Pass
+S1230,Gokul Krishnan,Male,Cs,B,86.7,18.4,Yes,High School,None,82.0,84.0,66.0,59.0,69.0,2025-11-14,Dr. Ramesh,A,11,72.0,360.0,B,Pass
+S1434,Suresh Babu,Male,Cs,B,80.1,3.2,Yes,Postgraduate,Sports,36.0,59.0,49.0,43.0,48.0,2025-11-13,Dr. Ramesh,A,11,47.0,235.0,D,Pass
+S1234,Nandhini Murugan,Female,It,A,79.7,11.3,Yes,Postgraduate,NSS,50.0,60.0,44.0,56.0,79.0,2025-11-08,Dr. Anitha,A,11,57.8,289.0,D,Pass
+S1075,Deepa Sundaram,Female,Mechanical,C,83.1,24.0,Yes,Graduate,Coding Club,86.0,78.0,71.0,74.0,85.0,2025-11-05,Dr. Mohan,C,11,78.8,394.0,B,Pass
+S1469,Rahul Pillai,Male,Ece,C,80.5,13.2,Yes,Primary,None,68.0,63.0,80.0,77.0,73.0,2025-11-06,Dr. Suresh,B,11,72.2,361.0,B,Pass
+S1473,Karthik Kumar,Male,Mechanical,B,67.7,9.7,Yes,Graduate,Music,38.0,47.0,49.0,51.0,71.0,2025-11-12,Dr. Mohan,C,11,51.2,256.0,D,Pass
+S1285,Naveen Kumar,Male,It,C,85.9,17.4,Yes,Graduate,None,67.0,77.0,50.0,79.0,85.0,2025-11-10,Dr. Anitha,A,11,71.6,358.0,B,Pass
+S1324,Lakshmi Devi,Female,Commerce,C,81.9,9.1,Yes,Primary,Sports,52.0,60.0,52.0,63.0,64.0,2025-11-11,Dr. Latha,D,11,58.2,291.0,D,Pass
+S1024,Anitha Pillai,Female,Mechanical,B,77.3,15.6,Yes,High School,None,61.0,57.0,78.0,58.0,53.0,2025-11-07,Dr. Mohan,C,11,61.4,307.0,C,Pass
+S1419,Praveen Murugan,Male,Mechanical,C,81.7,21.1,Yes,Primary,None,53.0,79.0,71.0,69.0,76.0,2025-11-14,Dr. Mohan,C,11,69.6,348.0,C,Pass
+S1155,Naveen Iyer,Male,Commerce,C,84.5,10.6,Yes,High School,None,32.0,53.0,58.0,62.0,79.0,2025-11-11,Dr. Latha,D,11,56.8,284.0,D,Pass
+S1479,Deepa Babu,Female,Commerce,A,90.1,10.6,Yes,Primary,Sports,57.0,45.0,52.0,61.0,73.0,2025-11-10,Dr. Latha,D,11,57.6,288.0,D,Pass
+S1192,Anitha Raj,Female,Mechanical,B,89.1,20.4,Yes,Graduate,Sports,78.0,73.0,79.0,89.0,74.0,2025-11-12,Dr. Mohan,C,11,78.6,393.0,B,Pass
+S1288,Anitha Raj,Female,It,A,71.9,15.6,Yes,High School,Music,56.0,70.0,44.0,55.0,61.0,2025-11-09,Dr. Anitha,A,11,57.2,286.0,D,Pass
+S1019,Anitha Raj,Female,Cs,A,96.7,12.0,Yes,High School,None,63.0,71.0,64.0,65.0,54.0,2025-11-13,Dr. Ramesh,A,11,63.4,317.0,C,Pass
+S1299,Harish Devi,Male,Mechanical,C,90.7,8.8,Yes,Graduate,None,69.0,36.0,99.0,59.0,74.0,2025-11-13,Dr. Mohan,C,11,67.4,337.0,C,Pass
+S1051,Nandhini Devi,Female,Ece,B,66.0,14.3,Yes,Graduate,NSS,57.0,77.0,63.0,62.0,60.0,2025-11-04,Dr. Suresh,B,11,63.8,319.0,C,Pass
+S1039,Gokul Raman,Male,Mechanical,B,80.1,17.6,Yes,Graduate,None,75.0,73.0,55.0,71.0,67.0,2025-11-04,Dr. Mohan,C,11,68.2,341.0,C,Pass
+S1194,Arun Selvam,Male,It,B,67.6,12.1,Yes,High School,Coding Club,47.0,73.0,56.0,52.0,71.0,2025-11-05,Dr. Anitha,A,11,59.8,299.0,D,Pass
+S1291,Deepa Iyer,Female,Cs,C,67.6,10.1,Yes,Postgraduate,Sports,54.0,65.0,41.0,55.0,64.0,2025-11-05,Dr. Ramesh,A,11,55.8,279.0,D,Pass
+S1189,Dinesh Nathan,Male,Mechanical,B,75.6,13.1,Yes,Primary,None,61.0,63.0,53.0,68.0,61.0,2025-11-08,Dr. Mohan,C,11,61.2,306.0,C,Pass
+S1496,Suresh Babu,Male,Cs,B,79.8,8.9,Yes,High School,None,54.0,57.0,59.0,55.0,57.0,2025-11-04,Dr. Ramesh,A,11,56.4,282.0,D,Pass
+S1006,Deepa Nathan,Female,Cs,A,85.2,14.2,Yes,High School,Coding Club,49.0,55.0,63.0,65.0,76.0,2025-11-06,Dr. Ramesh,A,11,61.6,308.0,C,Pass
+S1076,Rahul Pillai,Male,Cs,A,86.9,9.2,Yes,Primary,Music,52.0,41.0,60.0,62.0,74.0,2025-11-13,Dr. Ramesh,A,11,57.8,289.0,D,Pass
+S1143,Rahul Pillai,Male,Cs,A,73.2,20.3,Yes,High School,Sports,69.0,78.0,62.0,63.0,87.0,2025-11-06,Dr. Ramesh,A,11,71.8,359.0,B,Pass
+S1048,Kavya Devi,Female,Cs,B,67.5,40.0,Yes,Graduate,None,45.0,53.0,56.0,66.0,74.0,2025-11-06,Dr. Ramesh,A,11,58.8,294.0,D,Pass
+S1047,Vignesh Iyer,Male,Cs,C,80.1,3.5,Yes,Graduate,Coding Club,36.0,69.0,36.0,48.0,49.0,2025-11-07,Dr. Ramesh,A,11,47.6,238.0,D,Pass
+S1071,Keerthi Sundaram,Female,Cs,C,94.8,16.8,Yes,Postgraduate,NSS,66.0,63.0,61.0,70.0,78.0,2025-11-03,Dr. Ramesh,A,11,67.6,338.0,C,Pass
+S1311,Priya Raj,Female,Commerce,B,83.9,11.7,No,Graduate,Coding Club,45.0,80.0,47.0,69.0,60.0,2025-11-12,Dr. Latha,D,11,60.2,301.0,C,Pass
+S1080,Priya Murugan,Female,Cs,B,84.6,21.6,Yes,Primary,Sports,81.0,89.0,68.0,56.0,80.0,2025-11-09,Dr. Ramesh,A,11,74.8,374.0,B,Pass
+S1031,Dinesh Kumar,Male,Cs,C,83.5,10.9,Yes,Postgraduate,None,55.0,50.0,53.0,74.0,48.0,2025-11-07,Dr. Ramesh,A,11,56.0,280.0,D,Pass
+S1012,Meena Devi,Female,Cs,C,77.5,19.6,Yes,High School,None,77.0,77.0,71.0,80.0,74.0,2025-11-12,Dr. Ramesh,A,11,75.8,379.0,B,Pass
+S1359,Dinesh Nathan,Male,Commerce,C,100.0,16.4,Yes,Primary,Sports,83.0,73.0,53.0,71.0,82.0,2025-11-07,Dr. Latha,D,11,72.4,362.0,B,Pass
+S1485,Sanjay Kumar,Male,Cs,C,88.4,12.1,No,Graduate,None,52.0,69.0,38.0,60.0,60.0,2025-11-12,Dr. Ramesh,A,11,55.8,279.0,D,Pass
+S1270,Anitha Devi,Female,It,C,82.9,14.2,Yes,High School,Music,68.0,69.0,64.0,61.0,75.0,2025-11-08,Dr. Anitha,A,11,67.4,337.0,C,Pass
+S1116,Keerthi Babu,Female,Commerce,C,64.4,7.7,Yes,Primary,Sports,44.0,53.0,34.0,27.0,55.0,2025-11-04,Dr. Latha,D,11,42.6,213.0,D,Pass
+S1026,Janani Krishnan,Female,Mechanical,A,75.8,10.0,Yes,Graduate,None,34.0,58.0,53.0,54.0,51.0,2025-11-03,Dr. Mohan,C,11,50.0,250.0,D,Pass
+S1374,Harish Babu,Male,Cs,A,79.9,16.1,No,Primary,Coding Club,64.0,58.0,72.0,66.0,52.0,2025-11-09,Dr. Ramesh,A,11,62.4,312.0,C,Pass
+S1196,Karthik Nathan,Male,Cs,B,84.9,6.2,Yes,High School,Coding Club,57.0,46.0,45.0,51.0,47.0,2025-11-07,Dr. Ramesh,A,11,49.2,246.0,D,Pass
+S1362,Deepa Pillai,Female,It,C,94.4,17.8,Yes,Graduate,None,66.0,79.0,78.0,69.0,68.0,2025-11-12,Dr. Anitha,A,11,72.0,360.0,B,Pass
+S1066,Manoj Murugan,Male,Mechanical,B,64.7,19.4,No,High School,Sports,64.0,56.0,60.0,56.0,63.0,2025-11-12,Dr. Mohan,C,11,59.8,299.0,D,Pass
+S1271,Manoj Sundaram,Male,Mechanical,B,85.0,13.5,Yes,High School,None,66.0,69.0,62.0,61.0,57.0,2025-11-03,Dr. Mohan,C,11,63.0,315.0,C,Pass
+S1046,Janani Sundaram,Female,It,B,92.6,16.5,Yes,High School,None,58.0,71.0,55.0,84.0,74.0,2025-11-11,Dr. Anitha,A,11,68.4,342.0,C,Pass
+S1433,Lakshmi Kumar,Female,Cs,A,60.4,8.3,Yes,Graduate,Music,34.0,47.0,41.0,39.0,63.0,2025-11-03,Dr. Ramesh,A,11,44.8,224.0,D,Pass
+S1500,Rahul Sundaram,Male,Commerce,B,58.1,11.1,Yes,Primary,Sports,54.0,61.0,33.0,65.0,59.0,2025-11-10,Dr. Latha,D,11,54.4,272.0,D,Pass
+S1499,Lakshmi Devi,Female,Mechanical,B,59.3,12.6,Yes,Primary,NSS,60.0,53.0,57.0,51.0,57.0,2025-11-05,Dr. Mohan,C,11,55.6,278.0,D,Pass
+S1405,Naveen Sundaram,Male,It,B,100.0,15.4,Yes,High School,Coding Club,78.0,71.0,87.0,80.0,75.0,2025-11-07,Dr. Anitha,A,11,78.2,391.0,B,Pass
+S1244,Nandhini Murugan,Female,Cs,C,84.1,2.4,Yes,High School,Music,45.0,56.0,33.0,44.0,54.0,2025-11-04,Dr. Ramesh,A,11,46.4,232.0,D,Pass
+S1477,Priya Selvam,Female,It,B,68.9,13.8,Yes,Graduate,NSS,46.0,64.0,36.0,62.0,54.0,2025-11-11,Dr. Anitha,A,11,52.4,262.0,D,Pass
+S1491,Divya Kumar,Female,Mechanical,B,74.0,14.3,Yes,Postgraduate,None,64.0,67.0,50.0,66.0,57.0,2025-11-12,Dr. Mohan,C,11,60.8,304.0,C,Pass
+S1388,Janani Nathan,Female,It,A,71.1,8.4,No,Primary,Coding Club,23.0,50.0,49.0,38.0,40.0,2025-11-07,Dr. Anitha,A,11,40.0,200.0,D,Pass
+S1069,Vignesh Murugan,Male,Ece,B,80.1,3.3,Yes,Graduate,None,45.0,64.0,25.0,43.0,32.0,2025-11-05,Dr. Suresh,B,11,41.8,209.0,D,Pass
+S1022,Vignesh Selvam,Male,Ece,A,74.2,16.8,Yes,Postgraduate,Coding Club,68.0,59.0,52.0,64.0,47.0,2025-11-04,Dr. Suresh,B,11,58.0,290.0,D,Pass
+S1078,Dinesh Raman,Male,Cs,B,89.1,5.6,No,Primary,None,35.0,48.0,35.0,42.0,42.0,2025-11-10,Dr. Ramesh,A,11,40.4,202.0,D,Pass
+S1307,Vignesh Murugan,Male,Commerce,A,85.3,7.9,Yes,High School,Coding Club,45.0,60.0,53.0,65.0,53.0,2025-11-04,Dr. Latha,D,11,55.2,276.0,D,Pass
+S1453,Vignesh Raj,Male,Mechanical,C,61.6,16.8,Yes,Graduate,None,65.0,54.0,56.0,49.0,59.0,2025-11-11,Dr. Mohan,C,11,56.6,283.0,D,Pass
+S1237,Anitha Babu,Female,It,B,77.4,11.7,Yes,High School,Sports,64.0,55.0,47.0,58.0,54.0,2025-11-08,Dr. Anitha,A,11,55.6,278.0,D,Pass
+S1292,Gokul Raman,Male,Ece,A,78.3,10.9,Yes,High School,Sports,57.0,52.0,47.0,80.0,63.0,2025-11-12,Dr. Suresh,B,11,59.8,299.0,D,Pass
+S1492,Kavya Raj,Female,It,B,75.6,15.2,Yes,Graduate,Sports,53.0,56.0,67.0,61.0,64.0,2025-11-14,Dr. Anitha,A,11,60.2,301.0,C,Pass
+S1059,Meena Murugan,Female,It,A,85.9,12.4,Yes,Postgraduate,None,62.0,67.0,63.0,68.0,60.0,2025-11-05,Dr. Anitha,A,11,64.0,320.0,C,Pass
+S1126,Deepa Raj,Female,Mechanical,B,86.7,5.9,Yes,Graduate,None,44.0,66.0,36.0,61.0,52.0,2025-11-10,Dr. Mohan,C,11,51.8,259.0,D,Pass
+S1229,Swetha Pillai,Female,It,B,100.0,13.3,Yes,Primary,NSS,62.0,63.0,80.0,72.0,67.0,2025-11-08,Dr. Anitha,A,11,68.8,344.0,C,Pass
+S1283,Janani Krishnan,Female,It,C,65.0,16.5,Yes,Postgraduate,None,71.0,71.0,40.0,52.0,65.0,2025-11-03,Dr. Anitha,A,11,59.8,299.0,D,Pass
+S1043,Swetha Iyer,Female,It,C,85.9,20.6,Yes,Graduate,None,57.0,87.0,64.0,66.0,94.0,2025-11-06,Dr. Anitha,A,11,73.6,368.0,B,Pass
+S1005,Suresh Selvam,Male,Ece,A,72.7,18.9,Yes,High School,None,72.0,72.0,75.0,62.0,71.0,2025-11-11,Dr. Suresh,B,11,70.4,352.0,B,Pass
+S1122,Nandhini Murugan,Female,Cs,B,83.9,13.2,Yes,Postgraduate,Sports,46.0,57.0,39.0,52.0,56.0,2025-11-13,Dr. Ramesh,A,11,50.0,250.0,D,Pass
+S1169,Sanjay Selvam,Male,It,A,84.8,15.9,Yes,Graduate,None,85.0,78.0,65.0,68.0,73.0,2025-11-10,Dr. Anitha,A,11,73.8,369.0,B,Pass
+S1141,Sowmya Pillai,Female,It,A,82.6,13.7,Yes,High School,None,54.0,69.0,48.0,67.0,68.0,2025-11-09,Dr. Anitha,A,11,61.2,306.0,C,Pass
+S1315,Dinesh Pillai,Male,It,A,82.3,19.6,Yes,Graduate,NSS,71.0,68.0,58.0,76.0,75.0,2025-11-07,Dr. Anitha,A,11,69.6,348.0,C,Pass
+S1065,Dinesh Krishnan,Male,Cs,B,64.7,11.9,Yes,Graduate,Coding Club,41.0,72.0,53.0,71.0,56.0,2025-11-09,Dr. Ramesh,A,11,58.6,293.0,D,Pass
+S1333,Dinesh Raj,Male,Commerce,A,93.3,40.0,Yes,Postgraduate,Coding Club,59.0,88.0,72.0,61.0,75.0,2025-11-08,Dr. Latha,D,11,71.0,355.0,B,Pass
+S1110,Meena Pillai,Male,It,C,76.1,6.1,No,Graduate,Coding Club,38.0,51.0,49.0,51.0,62.0,2025-11-05,Dr. Anitha,A,11,50.2,251.0,D,Pass
+S1256,Suresh Devi,Male,It,C,80.1,14.6,No,High School,None,60.0,71.0,69.0,64.0,65.0,2025-11-13,Dr. Anitha,A,11,65.8,329.0,C,Pass
+S1282,Karthik Nathan,Male,Ece,C,72.4,21.4,Yes,Primary,Coding Club,88.0,77.0,55.0,72.0,74.0,2025-11-12,Dr. Suresh,B,11,73.2,366.0,B,Pass
+S1206,Sanjay Selvam,Male,Mechanical,A,92.8,10.5,Yes,High School,None,56.0,71.0,70.0,22.0,69.0,2025-11-08,Dr. Mohan,C,11,57.6,288.0,D,Pass
+S1007,Harish Devi,Male,It,B,81.1,7.6,Yes,Graduate,None,37.0,54.0,63.0,62.0,61.0,2025-11-11,Dr. Anitha,A,11,55.4,277.0,D,Pass
+S1287,Sanjay Raman,Male,It,A,61.8,11.1,No,Primary,Sports,55.0,44.0,39.0,50.0,61.0,2025-11-09,Dr. Anitha,A,11,49.8,249.0,D,Pass
+S1330,Swetha Krishnan,Female,It,A,63.4,19.1,Yes,High School,None,58.0,70.0,74.0,68.0,74.0,2025-11-12,Dr. Anitha,A,11,68.8,344.0,C,Pass
+S1260,Priya Raj,Female,It,B,62.1,7.3,Yes,Postgraduate,Coding Club,43.0,49.0,40.0,62.0,56.0,2025-11-13,Dr. Anitha,A,11,50.0,250.0,D,Pass
+S1123,Janani Krishnan,Female,Commerce,A,67.7,16.8,Yes,Primary,Coding Club,51.0,71.0,36.0,62.0,73.0,2025-11-05,Dr. Latha,D,11,58.6,293.0,D,Pass
+S1079,Janani Pillai,Female,Mechanical,C,67.9,9.3,Yes,Primary,Coding Club,50.0,40.0,43.0,46.0,56.0,2025-11-09,Dr. Mohan,C,11,47.0,235.0,D,Pass
+S1400,Dinesh Kumar,Male,Mechanical,A,95.7,7.0,Yes,High School,None,55.0,54.0,36.0,45.0,59.0,2025-11-11,Dr. Mohan,C,11,49.8,249.0,D,Pass
+S1152,Dinesh Iyer,Male,Cs,C,85.0,12.7,Yes,Graduate,None,72.0,69.0,54.0,68.0,68.0,2025-11-13,Dr. Ramesh,A,11,66.2,331.0,C,Pass
+S1344,Divya Pillai,Female,Cs,B,74.6,12.0,Yes,Graduate,None,50.0,64.0,51.0,59.0,52.0,2025-11-05,Dr. Ramesh,A,11,55.2,276.0,D,Pass
+S1164,Manoj Sundaram,Male,Commerce,B,81.7,19.9,Yes,Graduate,None,57.0,80.0,80.0,74.0,65.0,2025-11-13,Dr. Latha,D,11,71.2,356.0,B,Pass
+S1439,Gokul Devi,Male,Cs,C,72.3,11.8,Yes,High School,NSS,56.0,45.0,46.0,67.0,69.0,2025-11-04,Dr. Ramesh,A,11,56.6,283.0,D,Pass
+S1266,Anitha Selvam,Female,Cs,B,82.5,14.5,Yes,High School,NSS,58.0,54.0,59.0,76.0,69.0,2025-11-07,Dr. Ramesh,A,11,63.2,316.0,C,Pass
+S1378,Nandhini Raj,Female,Ece,C,88.7,12.7,No,Graduate,Coding Club,56.0,60.0,59.0,64.0,60.0,2025-11-07,Dr. Suresh,B,11,59.8,299.0,D,Pass
+S1329,Karthik Sundaram,Male,Ece,B,90.8,15.5,Yes,High School,Coding Club,63.0,79.0,63.0,72.0,70.0,2025-11-03,Dr. Suresh,B,11,69.4,347.0,C,Pass
+S1144,Arun Nathan,Male,Cs,B,86.9,6.9,Yes,High School,None,54.0,58.0,52.0,58.0,60.0,2025-11-08,Dr. Ramesh,A,11,56.4,282.0,D,Pass
+S1302,Deepa Raj,Female,Cs,B,70.4,13.2,Yes,High School,None,39.0,53.0,52.0,81.0,63.0,2025-11-12,Dr. Ramesh,A,11,57.6,288.0,D,Pass
+S1200,Priya Pillai,Female,It,A,71.7,14.6,Yes,High School,Coding Club,64.0,63.0,41.0,62.0,72.0,2025-11-13,Dr. Anitha,A,11,60.4,302.0,C,Pass
+S1042,Divya Kumar,Female,It,C,71.9,10.9,Yes,Graduate,Coding Club,48.0,52.0,45.0,53.0,58.0,2025-11-04,Dr. Anitha,A,11,51.2,256.0,D,Pass
+S1295,Nandhini Raj,Female,Cs,A,92.3,19.5,Yes,Graduate,NSS,83.0,86.0,63.0,75.0,79.0,2025-11-10,Dr. Ramesh,A,11,77.2,386.0,B,Pass
+S1459,Nandhini Babu,Female,Cs,B,86.3,12.4,Yes,Graduate,None,77.0,60.0,69.0,72.0,63.0,2025-11-10,Dr. Ramesh,A,11,68.2,341.0,C,Pass
+S1339,Suresh Selvam,Male,It,A,73.7,11.2,Yes,High School,None,55.0,60.0,56.0,77.0,55.0,2025-11-06,Dr. Anitha,A,11,60.6,303.0,C,Pass
+S1232,Sowmya Selvam,Female,Mechanical,B,68.0,6.1,Yes,Graduate,Coding Club,57.0,45.0,54.0,51.0,48.0,2025-11-04,Dr. Mohan,C,11,51.0,255.0,D,Pass
+S1246,Naveen Raman,Male,It,B,78.5,23.5,Yes,High School,Sports,65.0,87.0,61.0,75.0,60.0,2025-11-04,Dr. Anitha,A,11,69.6,348.0,C,Pass
+S1383,Meena Kumar,Female,Cs,B,58.1,18.4,No,High School,None,56.0,58.0,69.0,56.0,71.0,2025-11-09,Dr. Ramesh,A,11,62.0,310.0,C,Pass
+S1350,Sanjay Pillai,Male,Cs,B,83.6,18.8,Yes,Graduate,None,59.0,50.0,77.0,77.0,64.0,2025-11-13,Dr. Ramesh,A,11,65.4,327.0,C,Pass
+S1321,Harish Krishnan,Male,Mechanical,B,94.2,18.0,Yes,Graduate,Music,61.0,76.0,77.0,79.0,74.0,2025-11-12,Dr. Mohan,C,11,73.4,367.0,B,Pass
+S1264,Priya Murugan,Female,Commerce,A,73.0,23.6,Yes,Graduate,Sports,76.0,72.0,73.0,60.0,68.0,2025-11-08,Dr. Latha,D,11,69.8,349.0,C,Pass
+S1030,Sanjay Sundaram,Male,Mechanical,B,65.0,14.9,Yes,Graduate,Music,77.0,59.0,45.0,51.0,68.0,2025-11-06,Dr. Mohan,C,11,60.0,300.0,C,Pass
+S1239,Karthik Raman,Male,It,B,75.7,5.3,No,High School,None,29.0,32.0,38.0,47.0,50.0,2025-11-08,Dr. Anitha,A,11,39.2,196.0,F,Fail
+S1251,Sanjay Nathan,Male,Cs,A,87.9,11.1,Yes,High School,Sports,58.0,69.0,51.0,61.0,62.0,2025-11-03,Dr. Ramesh,A,11,60.2,301.0,C,Pass
+S1163,Praveen Raj,Male,Commerce,A,71.7,17.8,Yes,Primary,None,72.0,66.0,68.0,61.0,61.0,2025-11-13,Dr. Latha,D,11,65.6,328.0,C,Pass
+S1150,Suresh Babu,Male,It,A,81.7,12.1,Yes,Postgraduate,Coding Club,56.0,78.0,54.0,57.0,53.0,2025-11-04,Dr. Anitha,A,11,59.6,298.0,D,Pass
+S1458,Nandhini Devi,Female,It,B,73.9,13.2,Yes,Graduate,Sports,54.0,62.0,73.0,79.0,72.0,2025-11-10,Dr. Anitha,A,11,68.0,340.0,C,Pass
+S1466,Anitha Selvam,Female,It,B,91.1,8.0,No,Graduate,Coding Club,56.0,71.0,46.0,71.0,46.0,2025-11-10,Dr. Anitha,A,11,58.0,290.0,D,Pass
+S1095,Anitha Devi,Female,Cs,A,82.5,7.1,Yes,High School,Sports,63.0,63.0,38.0,53.0,64.0,2025-11-08,Dr. Ramesh,A,11,56.2,281.0,D,Pass
+S1222,Harish Babu,Male,Cs,C,81.4,8.9,Yes,High School,NSS,48.0,58.0,61.0,70.0,58.0,2025-11-11,Dr. Ramesh,A,11,59.0,295.0,D,Pass
+S1086,Deepa Pillai,Female,Ece,B,68.6,12.8,No,High School,None,55.0,47.0,53.0,42.0,46.0,2025-11-11,Dr. Suresh,B,11,48.6,243.0,D,Pass
+S1188,Manoj Raman,Male,Cs,B,91.3,19.8,Yes,Primary,Music,73.0,75.0,77.0,80.0,74.0,2025-11-13,Dr. Ramesh,A,11,75.8,379.0,B,Pass
+S1090,Lakshmi Iyer,Female,It,B,67.8,16.0,Yes,Postgraduate,Music,61.0,63.0,44.0,61.0,71.0,2025-11-13,Dr. Anitha,A,11,60.0,300.0,C,Pass
+S1327,Rahul Sundaram,Male,It,B,88.6,19.5,Yes,High School,Coding Club,66.0,68.0,72.0,68.0,93.0,2025-11-08,Dr. Anitha,A,11,73.4,367.0,B,Pass
+S1035,Nandhini Raman,Female,Commerce,C,80.4,12.2,Yes,Primary,Sports,50.0,57.0,55.0,43.0,56.0,2025-11-03,Dr. Latha,D,11,52.2,261.0,D,Pass
+S1218,Rahul Iyer,Male,Cs,C,85.7,0.0,Yes,High School,NSS,67.0,65.0,67.0,73.0,83.0,2025-11-07,Dr. Ramesh,A,11,71.0,355.0,B,Pass
+S1073,Sanjay Murugan,Male,Cs,C,88.0,18.9,Yes,High School,None,75.0,79.0,72.0,80.0,69.0,2025-11-10,Dr. Ramesh,A,11,75.0,375.0,B,Pass
+S1221,Manoj Krishnan,Male,Cs,B,100.0,6.5,Yes,High School,Sports,57.0,68.0,48.0,64.0,77.0,2025-11-08,Dr. Ramesh,A,11,62.8,314.0,C,Pass
+S1435,Gokul Pillai,Male,Cs,C,69.8,12.7,No,High School,NSS,58.0,44.0,29.0,61.0,64.0,2025-11-06,Dr. Ramesh,A,11,51.2,256.0,D,Pass
+S1486,Harish Nathan,Male,Cs,B,100.0,5.0,Yes,Primary,Sports,54.0,49.0,50.0,47.0,57.0,2025-11-08,Dr. Ramesh,A,11,51.4,257.0,D,Pass
+S1013,Kavya Murugan,Female,Cs,C,80.9,13.9,No,High School,Sports,60.0,63.0,51.0,51.0,51.0,2025-11-14,Dr. Ramesh,A,11,55.2,276.0,D,Pass
+S1199,Dinesh Kumar,Male,Mechanical,A,88.0,17.8,Yes,Postgraduate,NSS,62.0,64.0,68.0,94.0,91.0,2025-11-12,Dr. Mohan,C,11,75.8,379.0,B,Pass
+S1214,Dinesh Murugan,Male,Cs,B,66.9,16.3,Yes,High School,Music,53.0,54.0,53.0,40.0,65.0,2025-11-08,Dr. Ramesh,A,11,53.0,265.0,D,Pass
+S1447,Gokul Nathan,Male,Cs,B,83.0,14.2,Yes,Graduate,None,60.0,86.0,59.0,68.0,60.0,2025-11-10,Dr. Ramesh,A,11,66.6,333.0,C,Pass
+S1235,Gokul Kumar,Male,Cs,B,80.5,7.8,Yes,Primary,None,53.0,48.0,41.0,35.0,43.0,2025-11-13,Dr. Ramesh,A,11,44.0,220.0,D,Pass
+S1426,Arun Krishnan,Male,Mechanical,A,73.3,15.3,Yes,Graduate,Sports,39.0,71.0,71.0,75.0,64.0,2025-11-07,Dr. Mohan,C,11,64.0,320.0,C,Pass
+S1354,Dinesh Nathan,Male,Mechanical,A,80.4,14.0,Yes,Graduate,Music,56.0,72.0,39.0,65.0,66.0,2025-11-06,Dr. Mohan,C,11,59.6,298.0,D,Pass
+S1396,Meena Sundaram,Female,It,B,55.0,10.5,Yes,High School,Coding Club,40.0,50.0,56.0,46.0,48.0,2025-11-09,Dr. Anitha,A,11,48.0,240.0,D,Pass
+S1097,Gokul Iyer,Male,It,B,73.7,10.4,No,High School,Coding Club,46.0,52.0,35.0,59.0,64.0,2025-11-08,Dr. Anitha,A,11,51.2,256.0,D,Pass
+S1484,Nandhini Krishnan,Female,Ece,C,80.1,3.1,Yes,Postgraduate,None,55.0,61.0,54.0,45.0,58.0,2025-11-11,Dr. Suresh,B,11,54.6,273.0,D,Pass
+S1298,Suresh Kumar,Male,Mechanical,B,80.1,25.3,No,Primary,Sports,73.0,84.0,80.0,83.0,78.0,2025-11-03,Dr. Mohan,C,11,79.6,398.0,B,Pass
+S1064,Swetha Krishnan,Female,Ece,B,78.9,13.1,No,Graduate,Music,49.0,55.0,57.0,65.0,66.0,2025-11-06,Dr. Suresh,B,11,58.4,292.0,D,Pass
+S1223,Divya Raj,Female,Cs,A,58.8,11.3,Yes,Primary,Music,60.0,53.0,29.0,61.0,62.0,2025-11-09,Dr. Ramesh,A,11,53.0,265.0,D,Pass
+S1096,Gokul Devi,Male,Mechanical,A,85.6,10.9,Yes,Primary,Music,65.0,61.0,49.0,72.0,51.0,2025-11-06,Dr. Mohan,C,11,59.6,298.0,D,Pass
+S1014,Deepa Raj,Female,Cs,C,96.2,2.7,No,Primary,Sports,46.0,58.0,35.0,41.0,42.0,2025-11-14,Dr. Ramesh,A,11,44.4,222.0,D,Pass
+S1018,Dinesh Raj,Male,Cs,B,80.7,6.7,Yes,High School,Sports,61.0,45.0,36.0,55.0,60.0,2025-11-05,Dr. Ramesh,A,11,51.4,257.0,D,Pass
+S1368,Praveen Krishnan,Male,Mechanical,A,97.5,21.8,Yes,Primary,NSS,82.0,89.0,94.0,93.0,78.0,2025-11-09,Dr. Mohan,C,11,87.2,436.0,A,Pass
+S1247,Meena Babu,Female,Ece,A,74.3,11.7,Yes,High School,NSS,53.0,76.0,62.0,51.0,60.0,2025-11-10,Dr. Suresh,B,11,60.4,302.0,C,Pass
+S1394,Sowmya Selvam,Female,Mechanical,C,82.7,13.2,Yes,High School,NSS,65.0,51.0,75.0,65.0,88.0,2025-11-10,Dr. Mohan,C,11,68.8,344.0,C,Pass
+S1208,Nandhini Babu,Female,It,A,61.0,14.0,Yes,Postgraduate,None,44.0,63.0,52.0,73.0,58.0,2025-11-03,Dr. Anitha,A,11,58.0,290.0,D,Pass
+S1308,Meena Babu,Female,Cs,A,78.3,18.2,Yes,Graduate,None,74.0,69.0,60.0,57.0,72.0,2025-11-07,Dr. Ramesh,A,11,66.4,332.0,C,Pass
+S1465,Suresh Devi,Male,Cs,C,80.9,13.7,Yes,Primary,None,57.0,67.0,45.0,66.0,78.0,2025-11-07,Dr. Ramesh,A,11,62.6,313.0,C,Pass
+S1366,Janani Nathan,Female,Cs,A,86.2,17.4,Yes,Primary,None,61.0,73.0,57.0,62.0,66.0,2025-11-07,Dr. Ramesh,A,11,63.8,319.0,C,Pass
+S1040,Sowmya Raj,Female,Ece,B,80.1,8.1,No,Postgraduate,None,66.0,59.0,58.0,56.0,50.0,2025-11-05,Dr. Suresh,B,11,57.8,289.0,D,Pass
+S1087,Praveen Raj,Male,Mechanical,B,85.3,5.1,Yes,Primary,Music,39.0,45.0,100.0,52.0,53.0,2025-11-10,Dr. Mohan,C,11,57.8,289.0,D,Pass
+S1182,Karthik Devi,Male,It,A,76.6,16.5,Yes,Graduate,None,79.0,73.0,59.0,69.0,83.0,2025-11-03,Dr. Anitha,A,11,72.6,363.0,B,Pass
+S1348,Lakshmi Pillai,Female,Mechanical,B,79.9,14.0,Yes,High School,Sports,58.0,80.0,50.0,64.0,65.0,2025-11-10,Dr. Mohan,C,11,63.4,317.0,C,Pass
+S1146,Divya Babu,Female,Mechanical,A,75.5,20.8,Yes,High School,Sports,68.0,76.0,76.0,61.0,81.0,2025-11-06,Dr. Mohan,C,11,72.4,362.0,B,Pass
+S1159,Priya Raj,Female,Cs,C,82.5,15.6,Yes,Postgraduate,Music,73.0,66.0,51.0,69.0,63.0,2025-11-14,Dr. Ramesh,A,11,64.4,322.0,C,Pass
+S1411,Karthik Murugan,Male,Cs,A,68.6,18.4,Yes,High School,Music,76.0,59.0,63.0,67.0,67.0,2025-11-10,Dr. Ramesh,A,11,66.4,332.0,C,Pass
+S1372,Deepa Babu,Female,Cs,C,62.8,14.3,Yes,Graduate,Sports,65.0,59.0,76.0,67.0,56.0,2025-11-14,Dr. Ramesh,A,11,64.6,323.0,C,Pass
+S1450,Arun Murugan,Male,Ece,B,74.3,16.2,Yes,High School,Music,56.0,69.0,62.0,86.0,85.0,2025-11-07,Dr. Suresh,B,11,71.6,358.0,B,Pass
+S1356,Nandhini Devi,Female,Mechanical,A,83.4,11.7,Yes,Graduate,None,55.0,51.0,50.0,61.0,77.0,2025-11-10,Dr. Mohan,C,11,58.8,294.0,D,Pass
+S1201,Arun Kumar,Male,It,C,76.4,25.9,No,High School,NSS,65.0,81.0,69.0,83.0,89.0,2025-11-07,Dr. Anitha,A,11,77.4,387.0,B,Pass
+S1293,Meena Sundaram,Female,Ece,C,86.6,10.7,Yes,High School,Coding Club,55.0,57.0,60.0,46.0,70.0,2025-11-08,Dr. Suresh,B,11,57.6,288.0,D,Pass
+S1072,Harish Babu,Male,Ece,C,74.7,15.5,Yes,High School,Coding Club,54.0,57.0,51.0,58.0,64.0,2025-11-08,Dr. Suresh,B,11,56.8,284.0,D,Pass
+S1387,Gokul Nathan,Male,It,C,77.9,40.0,Yes,High School,Sports,62.0,60.0,70.0,57.0,76.0,2025-11-03,Dr. Anitha,A,11,65.0,325.0,C,Pass
+S1495,Karthik Raman,Male,It,C,75.5,15.1,Yes,Graduate,Sports,71.0,50.0,64.0,63.0,77.0,2025-11-13,Dr. Anitha,A,11,65.0,325.0,C,Pass
+S1392,Naveen Devi,Male,Mechanical,B,86.9,15.2,Yes,Postgraduate,Coding Club,66.0,69.0,60.0,75.0,75.0,2025-11-03,Dr. Mohan,C,11,69.0,345.0,C,Pass
+S1398,Gokul Raman,Male,Mechanical,B,84.4,19.2,Yes,High School,None,96.0,63.0,70.0,75.0,84.0,2025-11-08,Dr. Mohan,C,11,77.6,388.0,B,Pass
+S1487,Rahul Selvam,Male,Cs,C,74.9,10.2,No,Graduate,Coding Club,48.0,50.0,36.0,58.0,46.0,2025-11-09,Dr. Ramesh,A,11,47.6,238.0,D,Pass
+S1472,Deepa Babu,Female,Cs,A,90.7,12.0,Yes,Postgraduate,Sports,52.0,58.0,50.0,74.0,67.0,2025-11-03,Dr. Ramesh,A,11,60.2,301.0,C,Pass
+S1393,Naveen Kumar,Male,Mechanical,B,79.1,12.5,No,Graduate,Coding Club,53.0,61.0,51.0,64.0,75.0,2025-11-09,Dr. Mohan,C,11,60.8,304.0,C,Pass
+S1134,Nandhini Babu,Female,It,B,88.1,10.4,Yes,High School,None,60.0,77.0,54.0,61.0,69.0,2025-11-09,Dr. Anitha,A,11,64.2,321.0,C,Pass
+S1061,Anitha Babu,Female,Cs,B,78.7,7.7,Yes,Primary,None,46.0,63.0,30.0,52.0,54.0,2025-11-14,Dr. Ramesh,A,11,49.0,245.0,D,Pass
+S1382,Anitha Devi,Female,It,A,77.7,14.1,Yes,High School,None,53.0,74.0,69.0,72.0,57.0,2025-11-07,Dr. Anitha,A,11,65.0,325.0,C,Pass
+S1488,Deepa Murugan,Female,It,C,73.9,9.5,Yes,Graduate,None,35.0,55.0,53.0,65.0,52.0,2025-11-10,Dr. Anitha,A,11,52.0,260.0,D,Pass
+S1101,Lakshmi Pillai,Female,Cs,C,63.5,12.0,Yes,Graduate,None,38.0,55.0,44.0,46.0,56.0,2025-11-06,Dr. Ramesh,A,11,47.8,239.0,D,Pass
+S1020,Dinesh Kumar,Male,Ece,C,86.9,22.5,Yes,High School,Sports,73.0,62.0,68.0,66.0,71.0,2025-11-06,Dr. Suresh,B,11,68.0,340.0,C,Pass
+S1390,Arun Sundaram,Male,Ece,A,80.1,13.2,No,Primary,None,65.0,67.0,52.0,72.0,81.0,2025-11-10,Dr. Suresh,B,11,67.4,337.0,C,Pass
+S1471,Janani Raman,Female,Cs,B,61.3,5.4,Yes,Graduate,None,29.0,35.0,21.0,60.0,49.0,2025-11-08,Dr. Ramesh,A,11,38.8,194.0,F,Fail
+S1265,Lakshmi Krishnan,Female,It,A,68.8,19.6,Yes,High School,Coding Club,57.0,59.0,69.0,81.0,73.0,2025-11-13,Dr. Anitha,A,11,67.8,339.0,C,Pass
+S1277,Dinesh Iyer,Male,Commerce,B,78.0,7.2,No,Graduate,Music,26.0,61.0,37.0,42.0,46.0,2025-11-06,Dr. Latha,D,11,42.4,212.0,D,Pass
+S1009,Harish Kumar,Male,Cs,B,73.6,6.9,Yes,Graduate,Sports,36.0,51.0,51.0,35.0,57.0,2025-11-07,Dr. Ramesh,A,11,46.0,230.0,D,Pass
+S1310,Manoj Babu,Male,Ece,A,77.6,28.0,No,Postgraduate,Sports,84.0,81.0,60.0,81.0,92.0,2025-11-03,Dr. Suresh,B,11,79.6,398.0,B,Pass
+S1284,Gokul Pillai,Male,Commerce,C,88.8,7.4,Yes,Graduate,Coding Club,50.0,63.0,48.0,57.0,46.0,2025-11-09,Dr. Latha,D,11,52.8,264.0,D,Pass
+S1494,Divya Kumar,Female,Cs,C,70.0,10.7,Yes,Postgraduate,Sports,43.0,58.0,32.0,56.0,50.0,2025-11-07,Dr. Ramesh,A,11,47.8,239.0,D,Pass
+S1093,Meena Devi,Female,It,B,92.0,11.1,Yes,High School,Sports,60.0,66.0,60.0,58.0,59.0,2025-11-05,Dr. Anitha,A,11,60.6,303.0,C,Pass
+S1253,Karthik Iyer,Male,Cs,B,94.6,17.2,Yes,High School,None,60.0,78.0,88.0,70.0,90.0,2025-11-03,Dr. Ramesh,A,11,77.2,386.0,B,Pass
+S1033,Harish Selvam,Male,It,C,81.7,10.9,No,Graduate,None,52.0,63.0,61.0,49.0,57.0,2025-11-12,Dr. Anitha,A,11,56.4,282.0,D,Pass
+S1136,Praveen Iyer,Male,It,A,88.9,16.3,No,High School,NSS,70.0,73.0,57.0,71.0,62.0,2025-11-07,Dr. Anitha,A,11,66.6,333.0,C,Pass
+S1023,Sanjay Kumar,Male,Ece,A,80.3,14.6,Yes,Graduate,Music,72.0,67.0,57.0,74.0,64.0,2025-11-03,Dr. Suresh,B,11,66.8,334.0,C,Pass
+S1063,Praveen Selvam,Male,Commerce,C,81.0,12.8,Yes,High School,Coding Club,51.0,64.0,41.0,68.0,45.0,2025-11-03,Dr. Latha,D,11,53.8,269.0,D,Pass
+S1493,Swetha Sundaram,Female,It,A,84.0,5.1,Yes,Graduate,None,45.0,63.0,58.0,54.0,41.0,2025-11-06,Dr. Anitha,A,11,52.2,261.0,D,Pass
+S1216,Dinesh Nathan,Male,It,B,78.7,5.9,No,Graduate,Coding Club,45.0,40.0,46.0,56.0,33.0,2025-11-06,Dr. Anitha,A,11,44.0,220.0,D,Pass
+S1416,Anitha Nathan,Female,Mechanical,B,51.1,4.9,Yes,Primary,NSS,30.0,32.0,42.0,31.0,31.0,2025-11-09,Dr. Mohan,C,11,33.2,166.0,F,Fail
+S1428,Meena Babu,Female,It,A,87.4,15.0,Yes,High School,Sports,68.0,70.0,61.0,66.0,71.0,2025-11-10,Dr. Anitha,A,11,67.2,336.0,C,Pass
+S1258,Dinesh Sundaram,Male,It,B,78.2,11.4,Yes,Graduate,NSS,48.0,51.0,46.0,65.0,53.0,2025-11-11,Dr. Anitha,A,11,52.6,263.0,D,Pass
+S1053,Sanjay Raman,Male,Mechanical,A,87.9,18.5,Yes,Graduate,NSS,63.0,69.0,63.0,75.0,87.0,2025-11-05,Dr. Mohan,C,11,71.4,357.0,B,Pass
+S1417,Anitha Devi,Female,Mechanical,B,86.1,17.6,Yes,Graduate,None,68.0,84.0,68.0,70.0,84.0,2025-11-09,Dr. Mohan,C,11,74.8,374.0,B,Pass
+S1174,Divya Kumar,Female,It,A,83.3,13.9,Yes,Primary,NSS,45.0,74.0,56.0,66.0,76.0,2025-11-11,Dr. Anitha,A,11,63.4,317.0,C,Pass
+S1036,Gokul Krishnan,Male,It,C,83.0,8.5,Yes,High School,NSS,60.0,55.0,28.0,66.0,65.0,2025-11-04,Dr. Anitha,A,11,54.8,274.0,D,Pass
+S1179,Meena Kumar,Female,Ece,B,83.3,14.0,No,Graduate,Sports,63.0,70.0,47.0,76.0,62.0,2025-11-14,Dr. Suresh,B,11,63.6,318.0,C,Pass
+S1168,Harish Devi,Male,Cs,C,80.1,22.0,No,High School,Sports,74.0,70.0,86.0,62.0,69.0,2025-11-06,Dr. Ramesh,A,11,72.2,361.0,B,Pass
+S1227,Nandhini Babu,Female,It,A,77.9,11.3,Yes,Primary,Music,53.0,62.0,52.0,43.0,45.0,2025-11-06,Dr. Anitha,A,11,51.0,255.0,D,Pass
+S1121,Sanjay Devi,Male,Ece,C,85.5,19.9,Yes,Postgraduate,None,70.0,60.0,73.0,79.0,67.0,2025-11-14,Dr. Suresh,B,11,69.8,349.0,C,Pass
+S1276,Dinesh Krishnan,Male,It,A,69.2,18.6,Yes,Graduate,Coding Club,48.0,68.0,49.0,62.0,74.0,2025-11-07,Dr. Anitha,A,11,60.2,301.0,C,Pass
+S1045,Harish Sundaram,Male,Cs,C,64.1,12.9,Yes,High School,None,43.0,58.0,46.0,62.0,64.0,2025-11-08,Dr. Ramesh,A,11,54.6,273.0,D,Pass
+S1301,Rahul Babu,Male,Ece,C,52.5,8.1,Yes,High School,None,70.0,46.0,52.0,43.0,47.0,2025-11-05,Dr. Suresh,B,11,51.6,258.0,D,Pass
+S1325,Keerthi Sundaram,Female,Mechanical,B,85.5,17.4,Yes,High School,Coding Club,69.0,80.0,97.0,53.0,67.0,2025-11-05,Dr. Mohan,C,11,73.2,366.0,B,Pass
+S1077,Vignesh Devi,Male,Ece,A,75.5,17.7,Yes,Primary,Coding Club,58.0,72.0,62.0,73.0,72.0,2025-11-14,Dr. Suresh,B,11,67.4,337.0,C,Pass
+S1209,Dinesh Devi,Male,It,C,80.1,15.4,Yes,Postgraduate,NSS,68.0,49.0,47.0,44.0,65.0,2025-11-05,Dr. Anitha,A,11,54.6,273.0,D,Pass
+S1369,Arun Raj,Male,Cs,C,80.8,9.6,Yes,Primary,Coding Club,49.0,43.0,55.0,66.0,55.0,2025-11-13,Dr. Ramesh,A,11,53.6,268.0,D,Pass
+S1213,Meena Iyer,Female,Cs,C,76.6,14.7,Yes,Graduate,NSS,50.0,68.0,52.0,62.0,72.0,2025-11-07,Dr. Ramesh,A,11,60.8,304.0,C,Pass
+S1268,Arun Nathan,Male,Mechanical,C,85.7,11.4,Yes,High School,Coding Club,76.0,58.0,45.0,52.0,62.0,2025-11-07,Dr. Mohan,C,11,58.6,293.0,D,Pass
+S1312,Kavya Selvam,Female,Ece,A,67.9,13.2,Yes,Primary,None,68.0,42.0,74.0,59.0,77.0,2025-11-03,Dr. Suresh,B,11,64.0,320.0,C,Pass
+S1217,Suresh Pillai,Male,Commerce,B,86.1,18.9,Yes,Graduate,NSS,60.0,71.0,62.0,76.0,75.0,2025-11-11,Dr. Latha,D,11,68.8,344.0,C,Pass
+S1442,Naveen Sundaram,Male,It,C,91.7,19.4,Yes,Postgraduate,None,67.0,83.0,67.0,79.0,79.0,2025-11-08,Dr. Anitha,A,11,75.0,375.0,B,Pass
+S1010,Rahul Pillai,Male,It,A,86.8,5.2,Yes,Graduate,None,54.0,39.0,37.0,54.0,49.0,2025-11-08,Dr. Anitha,A,11,46.6,233.0,D,Pass
+S1410,Rahul Krishnan,Male,Mechanical,B,88.7,15.2,Yes,Graduate,NSS,57.0,53.0,66.0,69.0,73.0,2025-11-11,Dr. Mohan,C,11,63.6,318.0,C,Pass
+S1430,Divya Krishnan,Female,Cs,B,79.8,16.7,Yes,Graduate,None,53.0,68.0,65.0,76.0,64.0,2025-11-08,Dr. Ramesh,A,11,65.2,326.0,C,Pass
+S1286,Keerthi Selvam,Female,Ece,A,72.2,0.5,Yes,High School,Music,58.0,53.0,38.0,57.0,51.0,2025-11-12,Dr. Suresh,B,11,51.4,257.0,D,Pass
+S1296,Lakshmi Babu,Female,It,C,67.4,17.1,Yes,High School,Coding Club,64.0,63.0,70.0,59.0,62.0,2025-11-14,Dr. Anitha,A,11,63.6,318.0,C,Pass
+S1105,Anitha Babu,Female,Cs,C,75.5,9.3,No,High School,None,57.0,51.0,44.0,54.0,55.0,2025-11-10,Dr. Ramesh,A,11,52.2,261.0,D,Pass
+S1313,Harish Sundaram,Male,Cs,A,85.4,13.2,Yes,Graduate,Music,62.0,53.0,43.0,51.0,57.0,2025-11-14,Dr. Ramesh,A,11,53.2,266.0,D,Pass
+S1446,Kavya Raman,Female,Cs,A,60.5,8.2,No,Postgraduate,None,39.0,43.0,56.0,55.0,39.0,2025-11-05,Dr. Ramesh,A,11,46.4,232.0,D,Pass
+S1092,Deepa Iyer,Female,Mechanical,B,65.6,10.4,Yes,Graduate,Sports,64.0,48.0,63.0,46.0,56.0,2025-11-09,Dr. Mohan,C,11,55.4,277.0,D,Pass
+S1183,Harish Nathan,Male,It,B,100.0,1.9,Yes,Graduate,Music,44.0,52.0,45.0,49.0,56.0,2025-11-04,Dr. Anitha,A,11,49.2,246.0,D,Pass
+S1316,Swetha Nathan,Female,Commerce,A,46.4,15.5,Yes,High School,None,52.0,64.0,51.0,59.0,47.0,2025-11-04,Dr. Latha,D,11,54.6,273.0,D,Pass
+S1464,Manoj Sundaram,Male,It,A,76.1,19.6,Yes,Primary,Sports,64.0,70.0,76.0,84.0,91.0,2025-11-14,Dr. Anitha,A,11,77.0,385.0,B,Pass
+S1173,Priya Kumar,Female,Ece,C,75.8,14.7,Yes,Postgraduate,None,64.0,63.0,62.0,66.0,64.0,2025-11-10,Dr. Suresh,B,11,63.8,319.0,C,Pass
+S1233,Gokul Pillai,Male,Ece,C,67.4,7.1,Yes,High School,Music,38.0,51.0,49.0,42.0,65.0,2025-11-07,Dr. Suresh,B,11,49.0,245.0,D,Pass
+S1478,Dinesh Kumar,Male,It,C,81.7,8.2,No,High School,None,36.0,50.0,58.0,55.0,60.0,2025-11-03,Dr. Anitha,A,11,51.8,259.0,D,Pass
+S1037,Kavya Kumar,Female,Mechanical,A,83.5,15.6,Yes,Primary,NSS,58.0,64.0,67.0,72.0,59.0,2025-11-10,Dr. Mohan,C,11,64.0,320.0,C,Pass
+S1157,Manoj Murugan,Male,It,A,83.4,28.6,Yes,High School,None,80.0,63.0,90.0,79.0,100.0,2025-11-12,Dr. Anitha,A,11,82.4,412.0,A,Pass
+S1003,Kavya Babu,Female,Cs,C,76.0,9.7,Yes,Primary,None,51.0,48.0,35.0,61.0,48.0,2025-11-06,Dr. Ramesh,A,11,48.6,243.0,D,Pass
+S1243,Praveen Pillai,Male,Mechanical,B,80.9,14.7,No,High School,Music,56.0,87.0,47.0,70.0,78.0,2025-11-08,Dr. Mohan,C,11,67.6,338.0,C,Pass
+S1309,Gokul Pillai,Male,It,C,58.6,9.4,Yes,Postgraduate,None,55.0,49.0,51.0,28.0,52.0,2025-11-06,Dr. Anitha,A,11,47.0,235.0,D,Pass
+S1290,Rahul Sundaram,Male,Cs,C,93.5,18.5,Yes,Primary,Sports,74.0,72.0,77.0,46.0,88.0,2025-11-13,Dr. Ramesh,A,11,71.4,357.0,B,Pass
+S1049,Lakshmi Devi,Female,Ece,B,94.9,24.0,Yes,High School,NSS,67.0,89.0,77.0,81.0,91.0,2025-11-08,Dr. Suresh,B,11,81.0,405.0,A,Pass
+S1415,Manoj Krishnan,Male,Cs,B,74.8,8.7,Yes,Primary,Sports,50.0,37.0,55.0,60.0,59.0,2025-11-05,Dr. Ramesh,A,11,52.2,261.0,D,Pass
+S1422,Divya Raman,Female,Ece,C,89.9,21.1,Yes,Graduate,Music,70.0,70.0,52.0,82.0,75.0,2025-11-09,Dr. Suresh,B,11,69.8,349.0,C,Pass
+S1142,Karthik Raj,Male,Commerce,B,62.1,19.7,No,High School,Sports,54.0,63.0,55.0,50.0,70.0,2025-11-12,Dr. Latha,D,11,58.4,292.0,D,Pass
+S1224,Gokul Raj,Male,Commerce,B,70.0,20.1,Yes,High School,Coding Club,49.0,64.0,65.0,51.0,69.0,2025-11-09,Dr. Latha,D,11,59.6,298.0,D,Pass
+S1353,Praveen Sundaram,Male,Mechanical,A,80.1,15.4,Yes,Graduate,None,70.0,71.0,58.0,93.0,73.0,2025-11-10,Dr. Mohan,C,11,73.0,365.0,B,Pass
+S1184,Janani Sundaram,Female,Mechanical,C,84.8,17.2,Yes,High School,Sports,57.0,74.0,56.0,58.0,75.0,2025-11-08,Dr. Mohan,C,11,64.0,320.0,C,Pass
+S1332,Harish Raman,Male,Commerce,C,92.4,14.0,Yes,Graduate,None,47.0,57.0,77.0,77.0,66.0,2025-11-13,Dr. Latha,D,11,64.8,324.0,C,Pass
+S1451,Sowmya Selvam,Female,Ece,A,69.1,10.1,Yes,Postgraduate,None,39.0,43.0,47.0,54.0,53.0,2025-11-04,Dr. Suresh,B,11,47.2,236.0,D,Pass
+S1432,Swetha Selvam,Female,Cs,C,86.8,10.1,Yes,High School,NSS,42.0,46.0,45.0,45.0,58.0,2025-11-07,Dr. Ramesh,A,11,47.2,236.0,D,Pass
+S1161,Priya Pillai,Female,Mechanical,B,86.5,16.9,Yes,Graduate,Coding Club,67.0,74.0,65.0,83.0,76.0,2025-11-03,Dr. Mohan,C,11,73.0,365.0,B,Pass
+S1337,Swetha Selvam,Female,Mechanical,C,100.0,12.4,Yes,High School,None,77.0,61.0,47.0,70.0,62.0,2025-11-07,Dr. Mohan,C,11,63.4,317.0,C,Pass
+S1401,Janani Krishnan,Female,Cs,B,97.7,17.3,Yes,High School,None,57.0,90.0,62.0,75.0,79.0,2025-11-11,Dr. Ramesh,A,11,72.6,363.0,B,Pass
+S1220,Anitha Raman,Female,Cs,A,75.4,12.6,Yes,High School,None,87.0,56.0,25.0,42.0,65.0,2025-11-04,Dr. Ramesh,A,11,55.0,275.0,D,Pass
+S1100,Arun Raj,Male,Commerce,B,67.6,13.3,Yes,Graduate,NSS,57.0,63.0,63.0,63.0,47.0,2025-11-11,Dr. Latha,D,11,58.6,293.0,D,Pass
+S1381,Suresh Iyer,Male,Commerce,A,95.5,11.1,No,Postgraduate,NSS,51.0,63.0,65.0,66.0,62.0,2025-11-05,Dr. Latha,D,11,61.4,307.0,C,Pass
+S1236,Kavya Babu,Female,Commerce,A,59.8,16.1,Yes,Graduate,Music,68.0,62.0,59.0,56.0,60.0,2025-11-08,Dr. Latha,D,11,61.0,305.0,C,Pass
+S1455,Priya Murugan,Male,Cs,A,93.2,20.0,Yes,High School,None,60.0,88.0,71.0,72.0,64.0,2025-11-07,Dr. Ramesh,A,11,71.0,355.0,B,Pass
+S1118,Vignesh Nathan,Male,Mechanical,A,81.4,19.1,Yes,Primary,NSS,66.0,80.0,55.0,60.0,81.0,2025-11-03,Dr. Mohan,C,11,68.4,342.0,C,Pass
+S1342,Manoj Babu,Male,Ece,C,80.1,16.2,No,Graduate,Music,64.0,77.0,60.0,77.0,58.0,2025-11-07,Dr. Suresh,B,11,67.2,336.0,C,Pass
+S1002,Deepa Sundaram,Female,It,A,72.0,10.4,No,Postgraduate,Coding Club,54.0,48.0,33.0,50.0,45.0,2025-11-13,Dr. Anitha,A,11,46.0,230.0,D,Pass
+S1114,Manoj Raj,Male,Ece,B,76.9,13.9,Yes,High School,Coding Club,60.0,67.0,41.0,51.0,60.0,2025-11-10,Dr. Suresh,B,11,55.8,279.0,D,Pass
+S1467,Vignesh Raman,Male,It,A,100.0,11.1,Yes,Graduate,Sports,47.0,66.0,50.0,73.0,64.0,2025-11-14,Dr. Anitha,A,11,60.0,300.0,C,Pass
+S1175,Janani Pillai,Female,Cs,C,71.3,15.4,Yes,High School,None,64.0,61.0,67.0,60.0,74.0,2025-11-03,Dr. Ramesh,A,11,65.2,326.0,C,Pass
+S1254,Harish Raman,Male,Cs,B,99.2,13.4,Yes,Postgraduate,None,61.0,83.0,61.0,64.0,74.0,2025-11-10,Dr. Ramesh,A,11,68.6,343.0,C,Pass
+S1449,Nandhini Pillai,Female,Cs,B,53.2,11.7,Yes,High School,Coding Club,32.0,63.0,52.0,51.0,58.0,2025-11-03,Dr. Ramesh,A,11,51.2,256.0,D,Pass
+S1185,Rahul Kumar,Male,Mechanical,B,70.4,6.5,Yes,High School,Sports,22.0,41.0,51.0,45.0,49.0,2025-11-10,Dr. Mohan,C,11,41.6,208.0,D,Pass
+S1166,Meena Selvam,Female,Commerce,B,83.1,19.7,Yes,Graduate,Sports,54.0,89.0,60.0,80.0,82.0,2025-11-07,Dr. Latha,D,11,73.0,365.0,B,Pass
+S1482,Priya Kumar,Female,Ece,A,86.2,14.5,Yes,Postgraduate,Sports,76.0,70.0,60.0,67.0,58.0,2025-11-10,Dr. Suresh,B,11,66.2,331.0,C,Pass
+S1373,Harish Iyer,Male,Mechanical,C,81.5,8.4,Yes,High School,NSS,52.0,67.0,50.0,45.0,49.0,2025-11-03,Dr. Mohan,C,11,52.6,263.0,D,Pass
+S1275,Manoj Raj,Male,Ece,B,69.1,11.4,No,High School,None,51.0,61.0,47.0,54.0,62.0,2025-11-03,Dr. Suresh,B,11,55.0,275.0,D,Pass
+S1193,Janani Nathan,Female,Cs,C,71.0,16.7,No,High School,None,50.0,59.0,72.0,68.0,68.0,2025-11-09,Dr. Ramesh,A,11,63.4,317.0,C,Pass
+S1001,Karthik Pillai,Male,Cs,C,82.6,18.8,Yes,High School,NSS,58.0,61.0,68.0,69.0,97.0,2025-11-13,Dr. Ramesh,A,11,70.6,353.0,B,Pass
+S1055,Gokul Sundaram,Male,Cs,C,95.6,5.6,Yes,Postgraduate,Coding Club,54.0,60.0,51.0,46.0,55.0,2025-11-11,Dr. Ramesh,A,11,53.2,266.0,D,Pass
+S1376,Vignesh Krishnan,Male,Ece,B,80.8,14.4,Yes,High School,Music,54.0,74.0,58.0,65.0,68.0,2025-11-07,Dr. Suresh,B,11,63.8,319.0,C,Pass
+S1029,Keerthi Sundaram,Female,Mechanical,A,71.3,15.6,Yes,Postgraduate,NSS,52.0,58.0,68.0,60.0,48.0,2025-11-14,Dr. Mohan,C,11,57.2,286.0,D,Pass
+S1207,Swetha Iyer,Female,Mechanical,C,100.0,15.1,Yes,High School,None,66.0,68.0,69.0,77.0,85.0,2025-11-12,Dr. Mohan,C,11,73.0,365.0,B,Pass
+S1384,Arun Krishnan,Male,Ece,A,76.2,6.5,Yes,High School,None,46.0,40.0,62.0,46.0,70.0,2025-11-11,Dr. Suresh,B,11,52.8,264.0,D,Pass
+S1497,Arun Murugan,Male,Ece,A,91.7,18.5,Yes,Primary,Music,74.0,79.0,66.0,78.0,93.0,2025-11-06,Dr. Suresh,B,11,78.0,390.0,B,Pass
+S1050,Nandhini Pillai,Female,Ece,A,86.8,14.7,Yes,Primary,Sports,65.0,62.0,47.0,62.0,71.0,2025-11-09,Dr. Suresh,B,11,61.4,307.0,C,Pass
+S1351,Sowmya Babu,Female,Cs,A,86.9,4.2,Yes,High School,NSS,50.0,49.0,38.0,49.0,57.0,2025-11-14,Dr. Ramesh,A,11,48.6,243.0,D,Pass
+S1021,Keerthi Kumar,Female,Cs,B,82.1,16.2,No,Primary,Coding Club,53.0,66.0,56.0,70.0,73.0,2025-11-07,Dr. Ramesh,A,11,63.6,318.0,C,Pass
+S1294,Sanjay Iyer,Male,Ece,B,53.0,11.2,Yes,High School,None,58.0,66.0,36.0,46.0,50.0,2025-11-04,Dr. Suresh,B,11,51.2,256.0,D,Pass
+S1177,Deepa Selvam,Female,Cs,C,80.8,5.2,No,High School,Sports,47.0,59.0,31.0,48.0,58.0,2025-11-07,Dr. Ramesh,A,11,48.6,243.0,D,Pass
+S1336,Nandhini Pillai,Female,Ece,B,89.7,12.4,Yes,Graduate,Music,70.0,74.0,46.0,62.0,67.0,2025-11-03,Dr. Suresh,B,11,63.8,319.0,C,Pass
+S1380,Dinesh Devi,Male,Commerce,C,88.2,9.5,Yes,High School,None,65.0,66.0,45.0,46.0,56.0,2025-11-09,Dr. Latha,D,11,55.6,278.0,D,Pass
+S1034,Meena Selvam,Female,Ece,A,89.3,8.6,Yes,Graduate,NSS,36.0,82.0,73.0,62.0,62.0,2025-11-11,Dr. Suresh,B,11,63.0,315.0,C,Pass
+S1172,Harish Kumar,Male,Mechanical,C,100.0,9.8,Yes,High School,Sports,49.0,63.0,58.0,66.0,63.0,2025-11-08,Dr. Mohan,C,11,59.8,299.0,D,Pass
+S1008,Deepa Raj,Female,Commerce,B,77.5,7.2,Yes,Postgraduate,NSS,41.0,40.0,56.0,71.0,56.0,2025-11-11,Dr. Latha,D,11,52.8,264.0,D,Pass
+S1319,Keerthi Krishnan,Female,Cs,A,72.7,8.4,Yes,High School,None,48.0,51.0,54.0,58.0,64.0,2025-11-04,Dr. Ramesh,A,11,55.0,275.0,D,Pass
+S1250,Gokul Raman,Male,Cs,C,74.9,13.2,Yes,Graduate,Music,62.0,58.0,53.0,63.0,49.0,2025-11-06,Dr. Ramesh,A,11,57.0,285.0,D,Pass
+S1107,Keerthi Devi,Female,Ece,B,89.3,8.2,No,High School,None,57.0,50.0,57.0,51.0,64.0,2025-11-11,Dr. Suresh,B,11,55.8,279.0,D,Pass
+S1414,Manoj Raj,Male,Cs,A,96.1,8.0,Yes,High School,Coding Club,48.0,55.0,43.0,41.0,48.0,2025-11-10,Dr. Ramesh,A,11,47.0,235.0,D,Pass
+S1098,Divya Murugan,Female,Ece,C,60.7,17.9,Yes,High School,None,59.0,49.0,66.0,53.0,65.0,2025-11-04,Dr. Suresh,B,11,58.4,292.0,D,Pass
+S1111,Karthik Iyer,Male,Ece,C,80.1,14.1,Yes,High School,Coding Club,63.0,80.0,69.0,61.0,77.0,2025-11-11,Dr. Suresh,B,11,70.0,350.0,B,Pass
+S1361,Nandhini Raman,Female,Cs,A,82.3,3.5,Yes,Graduate,NSS,51.0,42.0,31.0,36.0,55.0,2025-11-08,Dr. Ramesh,A,11,43.0,215.0,D,Pass
+S1070,Sanjay Iyer,Male,Cs,C,75.2,17.1,Yes,Postgraduate,Coding Club,53.0,61.0,60.0,44.0,77.0,2025-11-03,Dr. Ramesh,A,11,59.0,295.0,D,Pass
+S1347,Meena Nathan,Female,Cs,C,100.0,13.2,Yes,High School,None,81.0,63.0,76.0,72.0,77.0,2025-11-06,Dr. Ramesh,A,11,73.8,369.0,B,Pass
+S1436,Harish Krishnan,Male,Mechanical,A,66.5,13.2,No,Primary,Music,44.0,47.0,44.0,50.0,60.0,2025-11-12,Dr. Mohan,C,11,49.0,245.0,D,Pass
+S1130,Divya Nathan,Male,Ece,A,84.5,11.7,No,High School,Sports,53.0,54.0,54.0,56.0,58.0,2025-11-11,Dr. Suresh,B,11,55.0,275.0,D,Pass
+S1317,Janani Devi,Female,It,C,64.4,7.3,Yes,Primary,None,43.0,57.0,34.0,30.0,42.0,2025-11-07,Dr. Anitha,A,11,41.2,206.0,D,Pass
+S1448,Meena Pillai,Female,Ece,B,76.0,14.7,No,Postgraduate,Sports,57.0,63.0,72.0,77.0,76.0,2025-11-06,Dr. Suresh,B,11,69.0,345.0,C,Pass
+S1259,Naveen Babu,Male,Ece,B,73.3,17.0,No,High School,Coding Club,70.0,79.0,50.0,57.0,66.0,2025-11-07,Dr. Suresh,B,11,64.4,322.0,C,Pass
+S1323,Kavya Babu,Female,It,A,89.5,1.8,Yes,Graduate,Coding Club,45.0,48.0,52.0,51.0,63.0,2025-11-04,Dr. Anitha,A,11,51.8,259.0,D,Pass
+S1151,Priya Murugan,Female,It,C,84.4,15.4,Yes,Graduate,Music,62.0,72.0,80.0,52.0,77.0,2025-11-12,Dr. Anitha,A,11,68.6,343.0,C,Pass
+S1475,Keerthi Raj,Female,Cs,A,75.8,7.2,Yes,High School,NSS,48.0,59.0,49.0,55.0,63.0,2025-11-07,Dr. Ramesh,A,11,54.8,274.0,D,Pass
+S1338,Arun Krishnan,Male,Mechanical,C,71.4,13.3,Yes,High School,Music,52.0,56.0,56.0,28.0,54.0,2025-11-12,Dr. Mohan,C,11,49.2,246.0,D,Pass
+S1027,Sanjay Murugan,Male,Ece,B,82.9,18.4,Yes,Graduate,NSS,67.0,86.0,65.0,82.0,83.0,2025-11-13,Dr. Suresh,B,11,76.6,383.0,B,Pass
+S1399,Suresh Nathan,Male,It,C,93.5,16.0,Yes,Graduate,NSS,61.0,69.0,72.0,67.0,63.0,2025-11-10,Dr. Anitha,A,11,66.4,332.0,C,Pass
+S1424,Sowmya Nathan,Female,Mechanical,B,74.2,14.5,Yes,High School,None,61.0,72.0,49.0,68.0,75.0,2025-11-04,Dr. Mohan,C,11,65.0,325.0,C,Pass
+S1094,Naveen Pillai,Male,It,A,100.0,12.2,Yes,Graduate,Music,63.0,78.0,57.0,63.0,63.0,2025-11-12,Dr. Anitha,A,11,64.8,324.0,C,Pass
+S1429,Naveen Raj,Male,Cs,A,90.6,6.2,Yes,High School,Sports,49.0,54.0,43.0,63.0,61.0,2025-11-06,Dr. Ramesh,A,11,54.0,270.0,D,Pass
+S1149,Deepa Babu,Female,Cs,C,70.8,12.9,Yes,High School,NSS,52.0,59.0,48.0,65.0,53.0,2025-11-06,Dr. Ramesh,A,11,55.4,277.0,D,Pass
+S1481,Sanjay Murugan,Male,Cs,C,79.3,7.6,Yes,High School,Music,43.0,55.0,34.0,50.0,56.0,2025-11-11,Dr. Ramesh,A,11,47.6,238.0,D,Pass
+S1423,Meena Iyer,Female,Cs,A,62.5,11.7,Yes,High School,None,45.0,55.0,47.0,66.0,49.0,2025-11-14,Dr. Ramesh,A,11,52.4,262.0,D,Pass
+S1120,Manoj Sundaram,Male,Cs,C,70.1,15.7,Yes,High School,None,57.0,67.0,48.0,65.0,65.0,2025-11-03,Dr. Ramesh,A,11,60.4,302.0,C,Pass
+S1406,Lakshmi Krishnan,Female,Cs,C,96.2,14.8,Yes,Primary,None,71.0,70.0,0.0,92.0,70.0,2025-11-07,Dr. Ramesh,A,11,60.6,303.0,C,Pass
+S1139,Rahul Raj,Male,Cs,A,61.5,13.2,Yes,Graduate,None,68.0,77.0,53.0,83.0,68.0,2025-11-12,Dr. Ramesh,A,11,69.8,349.0,C,Pass
+S1170,Arun Sundaram,Male,Ece,C,92.6,19.4,Yes,High School,None,73.0,92.0,75.0,77.0,69.0,2025-11-09,Dr. Suresh,B,11,77.2,386.0,B,Pass
+S1364,Divya Iyer,Female,Commerce,B,80.6,17.2,Yes,Primary,NSS,80.0,57.0,67.0,84.0,61.0,2025-11-07,Dr. Latha,D,11,69.8,349.0,C,Pass
+S1203,Rahul Nathan,Male,Cs,A,94.0,13.5,Yes,Graduate,Coding Club,70.0,86.0,56.0,62.0,68.0,2025-11-08,Dr. Ramesh,A,11,68.4,342.0,C,Pass
+S1148,Rahul Murugan,Male,Cs,C,68.5,15.0,Yes,Primary,NSS,37.0,67.0,67.0,62.0,56.0,2025-11-13,Dr. Ramesh,A,11,57.8,289.0,D,Pass
+S1278,Priya Iyer,Female,It,C,78.6,13.1,Yes,Postgraduate,None,60.0,64.0,53.0,44.0,66.0,2025-11-03,Dr. Anitha,A,11,57.4,287.0,D,Pass
+S1257,Meena Murugan,Male,Commerce,C,79.3,11.1,Yes,Primary,NSS,36.0,52.0,35.0,60.0,41.0,2025-11-10,Dr. Latha,D,11,44.8,224.0,D,Pass
+S1457,Suresh Devi,Male,Ece,A,71.0,10.9,Yes,Graduate,NSS,47.0,62.0,47.0,66.0,61.0,2025-11-12,Dr. Suresh,B,11,56.6,283.0,D,Pass
+S1441,Deepa Murugan,Female,It,C,74.3,11.2,Yes,Primary,Sports,50.0,65.0,70.0,47.0,58.0,2025-11-11,Dr. Anitha,A,11,58.0,290.0,D,Pass
+S1132,Deepa Iyer,Female,Ece,C,85.3,7.0,No,Graduate,Coding Club,42.0,56.0,38.0,44.0,70.0,2025-11-09,Dr. Suresh,B,11,50.0,250.0,D,Pass
+S1153,Keerthi Devi,Female,Cs,C,89.8,13.8,No,High School,Music,49.0,75.0,70.0,73.0,67.0,2025-11-14,Dr. Ramesh,A,11,66.8,334.0,C,Pass
+S1363,Rahul Iyer,Male,Ece,C,93.6,20.1,Yes,High School,Sports,70.0,81.0,75.0,76.0,83.0,2025-11-06,Dr. Suresh,B,11,77.0,385.0,B,Pass
